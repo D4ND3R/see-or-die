@@ -1,0 +1,879 @@
+{
+ "name": "Game",
+ "className": "DataModel",
+ "children": [
+  {
+   "name": "ReplicatedStorage",
+   "className": "ReplicatedStorage",
+   "children": [
+    {
+     "name": "MovementShared",
+     "className": "Folder",
+     "children": [
+      {
+       "name": "MovementConfig",
+       "className": "ModuleScript",
+       "children": [],
+       "filePaths": [
+        "src/ReplicatedStorage/MovementShared/MovementConfig.lua"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Shared",
+     "className": "Folder",
+     "children": [
+      {
+       "name": "Modules",
+       "className": "Folder",
+       "children": [
+        {
+         "name": "GameplayConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/GameplayConfig.lua"
+         ]
+        },
+        {
+         "name": "WeaponsConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/WeaponsConfig.lua"
+         ]
+        },
+        {
+         "name": "BlindVision",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/BlindVision.lua"
+         ]
+        },
+        {
+         "name": "AbilitiesConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/AbilitiesConfig.lua"
+         ]
+        },
+        {
+         "name": "AudioConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/AudioConfig.lua"
+         ]
+        },
+        {
+         "name": "EffectsConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/EffectsConfig.lua"
+         ]
+        },
+        {
+         "name": "AssetIds",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/AssetIds.lua"
+         ]
+        },
+        {
+         "name": "SoundLibrary",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/SoundLibrary.lua"
+         ]
+        },
+        {
+         "name": "UiEffectData",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/UiEffectData.lua"
+         ]
+        },
+        {
+         "name": "ClickAnimationModule",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/ClickAnimationModule.lua"
+         ]
+        },
+        {
+         "name": "Rarity",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/Rarity.lua"
+         ]
+        },
+        {
+         "name": "SkinsConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/SkinsConfig.lua"
+         ]
+        },
+        {
+         "name": "EmotesConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/EmotesConfig.lua"
+         ]
+        },
+        {
+         "name": "ModesConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/ModesConfig.lua"
+         ]
+        },
+        {
+         "name": "ShopConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/ShopConfig.lua"
+         ]
+        },
+        {
+         "name": "SkinApplier",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Modules/SkinApplier.lua"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Controllers",
+       "className": "Folder",
+       "children": [
+        {
+         "name": "SfxController",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Controllers/SfxController.lua"
+         ]
+        },
+        {
+         "name": "MusicController",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Controllers/MusicController.lua"
+         ]
+        },
+        {
+         "name": "VfxController",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Controllers/VfxController.lua"
+         ]
+        },
+        {
+         "name": "UiVfxController",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Controllers/UiVfxController.lua"
+         ]
+        },
+        {
+         "name": "DataController",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Controllers/DataController.lua"
+         ]
+        },
+        {
+         "name": "PanelController",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ReplicatedStorage/Shared/Controllers/PanelController.lua"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Remotes",
+       "className": "Folder",
+       "children": [
+        {
+         "name": "ChangeStateRemote",
+         "className": "RemoteFunction",
+         "children": []
+        },
+        {
+         "name": "RoundGuiRemote",
+         "className": "RemoteEvent",
+         "children": []
+        },
+        {
+         "name": "AbilityRemote",
+         "className": "RemoteEvent",
+         "children": []
+        },
+        {
+         "name": "NoiseRemote",
+         "className": "RemoteEvent",
+         "children": []
+        },
+        {
+         "name": "EffectRemote",
+         "className": "RemoteEvent",
+         "children": []
+        },
+        {
+         "name": "LoadoutRemote",
+         "className": "RemoteFunction",
+         "children": []
+        },
+        {
+         "name": "DataRemote",
+         "className": "RemoteEvent",
+         "children": []
+        },
+        {
+         "name": "ShopRemote",
+         "className": "RemoteFunction",
+         "children": []
+        },
+        {
+         "name": "RoundRemote",
+         "className": "RemoteEvent",
+         "children": []
+        },
+        {
+         "name": "WeaponRemote",
+         "className": "RemoteEvent",
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Animations",
+       "className": "Folder",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ServerScriptService",
+   "className": "ServerScriptService",
+   "children": [
+    {
+     "name": "MovementSanity",
+     "className": "Script",
+     "children": [],
+     "filePaths": [
+      "src/ServerScriptService/MovementSanity.server.lua"
+     ]
+    },
+    {
+     "name": "Server",
+     "className": "Folder",
+     "children": [
+      {
+       "name": "Main",
+       "className": "Script",
+       "children": [],
+       "filePaths": [
+        "src/ServerScriptService/Server/Main.server.lua"
+       ]
+      },
+      {
+       "name": "Modules",
+       "className": "Folder",
+       "children": [
+        {
+         "name": "GameConfig",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/GameConfig.lua"
+         ]
+        },
+        {
+         "name": "GameState",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/GameState.lua"
+         ]
+        },
+        {
+         "name": "MapManager",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/MapManager.lua"
+         ]
+        },
+        {
+         "name": "VotationManager",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/VotationManager.lua"
+         ]
+        },
+        {
+         "name": "PlayerManager",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/PlayerManager.lua"
+         ]
+        },
+        {
+         "name": "RoundModule",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/RoundModule.lua"
+         ]
+        },
+        {
+         "name": "NoiseService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/NoiseService.lua"
+         ]
+        },
+        {
+         "name": "AbilityService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/AbilityService.lua"
+         ]
+        },
+        {
+         "name": "LoadoutService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/LoadoutService.lua"
+         ]
+        },
+        {
+         "name": "EffectService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/EffectService.lua"
+         ]
+        },
+        {
+         "name": "WeaponService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/WeaponService.lua"
+         ]
+        },
+        {
+         "name": "WeaponModule",
+         "className": "ModuleScript",
+         "children": [
+          {
+           "name": "HitboxModule",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/ServerScriptService/Server/Modules/WeaponModule/HitboxModule.lua"
+           ]
+          }
+         ],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/WeaponModule/init.lua"
+         ]
+        },
+        {
+         "name": "DataService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/DataService.lua"
+         ]
+        },
+        {
+         "name": "ShopService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/ShopService.lua"
+         ]
+        },
+        {
+         "name": "TeamService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/TeamService.lua"
+         ]
+        },
+        {
+         "name": "DamageService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/DamageService.lua"
+         ]
+        },
+        {
+         "name": "CoinService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/CoinService.lua"
+         ]
+        },
+        {
+         "name": "RoundStats",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/RoundStats.lua"
+         ]
+        },
+        {
+         "name": "ModeVoteService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/ModeVoteService.lua"
+         ]
+        },
+        {
+         "name": "CutsceneService",
+         "className": "ModuleScript",
+         "children": [],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/CutsceneService.lua"
+         ]
+        },
+        {
+         "name": "GameModes",
+         "className": "ModuleScript",
+         "children": [
+          {
+           "name": "Classic",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/ServerScriptService/Server/Modules/GameModes/Classic.lua"
+           ]
+          },
+          {
+           "name": "Infection",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/ServerScriptService/Server/Modules/GameModes/Infection.lua"
+           ]
+          },
+          {
+           "name": "Juggernaut",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/ServerScriptService/Server/Modules/GameModes/Juggernaut.lua"
+           ]
+          },
+          {
+           "name": "PureBlindness",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/ServerScriptService/Server/Modules/GameModes/PureBlindness.lua"
+           ]
+          },
+          {
+           "name": "King",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/ServerScriptService/Server/Modules/GameModes/King.lua"
+           ]
+          },
+          {
+           "name": "Tag",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/ServerScriptService/Server/Modules/GameModes/Tag.lua"
+           ]
+          },
+          {
+           "name": "TeamBlindness",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/ServerScriptService/Server/Modules/GameModes/TeamBlindness.lua"
+           ]
+          }
+         ],
+         "filePaths": [
+          "src/ServerScriptService/Server/Modules/GameModes/init.lua"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StarterPlayer",
+   "className": "StarterPlayer",
+   "children": [
+    {
+     "name": "StarterCharacterScripts",
+     "className": "StarterCharacterScripts",
+     "children": [
+      {
+       "name": "Animate",
+       "className": "LocalScript",
+       "children": [],
+       "filePaths": [
+        "src/StarterPlayer/StarterCharacterScripts/Animate.client.lua"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "StarterPlayerScripts",
+     "className": "StarterPlayerScripts",
+     "children": [
+      {
+       "name": "CustomMovementController",
+       "className": "LocalScript",
+       "children": [
+        {
+         "name": "Modules",
+         "className": "Folder",
+         "children": [
+          {
+           "name": "Util",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/Util.lua"
+           ]
+          },
+          {
+           "name": "R6Rig",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/R6Rig.lua"
+           ]
+          },
+          {
+           "name": "KeyframeClip",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/KeyframeClip.lua"
+           ]
+          },
+          {
+           "name": "ClipLibrary",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/ClipLibrary.lua"
+           ]
+          },
+          {
+           "name": "ShiftLockController",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/ShiftLockController.lua"
+           ]
+          },
+          {
+           "name": "CameraController",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/CameraController.lua"
+           ]
+          },
+          {
+           "name": "CrosshairController",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/CrosshairController.lua"
+           ]
+          },
+          {
+           "name": "MovementController",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/MovementController.lua"
+           ]
+          },
+          {
+           "name": "ProceduralAnimator",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/ProceduralAnimator.lua"
+           ]
+          },
+          {
+           "name": "AnimationController",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/AnimationController.lua"
+           ]
+          },
+          {
+           "name": "DashController",
+           "className": "ModuleScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/Modules/DashController.lua"
+           ]
+          }
+         ]
+        }
+       ],
+       "filePaths": [
+        "src/StarterPlayer/StarterPlayerScripts/CustomMovementController/init.client.lua"
+       ]
+      },
+      {
+       "name": "Client",
+       "className": "Folder",
+       "children": [
+        {
+         "name": "BlindVisionClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/BlindVisionClient.client.lua"
+         ]
+        },
+        {
+         "name": "AbilitiesClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/AbilitiesClient.client.lua"
+         ]
+        },
+        {
+         "name": "NoiseClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/NoiseClient.client.lua"
+         ]
+        },
+        {
+         "name": "FootprintClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/FootprintClient.client.lua"
+         ]
+        },
+        {
+         "name": "WeaponClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/WeaponClient.client.lua"
+         ]
+        },
+        {
+         "name": "PlayerListClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/PlayerListClient.client.lua"
+         ]
+        },
+        {
+         "name": "InventoryClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/InventoryClient.client.lua"
+         ]
+        },
+        {
+         "name": "HudClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/HudClient.client.lua"
+         ]
+        },
+        {
+         "name": "EffectsClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/EffectsClient.client.lua"
+         ]
+        },
+        {
+         "name": "Client",
+         "className": "Folder",
+         "children": [
+          {
+           "name": "RoundGuiScript",
+           "className": "LocalScript",
+           "children": [],
+           "filePaths": [
+            "src/StarterPlayer/StarterPlayerScripts/Client/Client/RoundGuiScript.client.lua"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "ArmoryClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/ArmoryClient.client.lua"
+         ]
+        },
+        {
+         "name": "EmotesClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/EmotesClient.client.lua"
+         ]
+        },
+        {
+         "name": "ShopClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/ShopClient.client.lua"
+         ]
+        },
+        {
+         "name": "ModeVoteClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/ModeVoteClient.client.lua"
+         ]
+        },
+        {
+         "name": "CutsceneClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/CutsceneClient.client.lua"
+         ]
+        },
+        {
+         "name": "NameTagClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/NameTagClient.client.lua"
+         ]
+        },
+        {
+         "name": "WorldFxClient",
+         "className": "LocalScript",
+         "children": [],
+         "filePaths": [
+          "src/StarterPlayer/StarterPlayerScripts/Client/WorldFxClient.client.lua"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "StarterGui",
+   "className": "StarterGui",
+   "children": [
+    {
+     "name": "Gui",
+     "className": "Folder",
+     "children": [
+      {
+       "name": "GuiManager",
+       "className": "LocalScript",
+       "children": [],
+       "filePaths": [
+        "src/StarterGui/Gui/GuiManager.client.lua"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ServerStorage",
+   "className": "ServerStorage",
+   "children": [
+    {
+     "name": "Maps",
+     "className": "Folder",
+     "children": []
+    },
+    {
+     "name": "Weapons",
+     "className": "Folder",
+     "children": []
+    }
+   ]
+  },
+  {
+   "name": "Workspace",
+   "className": "Workspace",
+   "children": [
+    {
+     "name": "RoundSpawns",
+     "className": "Folder",
+     "children": [
+      {
+       "name": "LobbySpawn",
+       "className": "Part",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

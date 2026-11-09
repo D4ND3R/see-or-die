@@ -1,0 +1,87 @@
+[
+  {
+    "name": "HealthBar01_Clasica.png",
+    "size": [
+      1024,
+      256
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bbox": [
+      62,
+      31,
+      962,
+      225
+    ]
+  },
+  {
+    "name": "HealthBar02_Venda.png",
+    "size": [
+      1024,
+      256
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bbox": [
+      62,
+      33,
+      962,
+      223
+    ]
+  },
+  {
+    "name": "HealthBar03_Eco.png",
+    "size": [
+      1024,
+      256
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bbox": [
+      66,
+      16,
+      958,
+      240
+    ]
+  },
+  {
+    "name": "HealthBar04_Segmentada.png",
+    "size": [
+      1024,
+      256
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bbox": [
+      62,
+      31,
+      962,
+      224
+    ]
+  },
+  {
+    "name": "HealthBar05_Comic.png",
+    "size": [
+      1024,
+      256
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bbox": [
+      127,
+      16,
+      896,
+      240
+    ]
+  }
+]

@@ -1,0 +1,432 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <Item class="Tool" referent="RBX_Espada">
+    <Properties>
+      <string name="Name">Espada</string>
+      <bool name="RequiresHandle">true</bool>
+      <bool name="CanBeDropped">false</bool>
+    </Properties>
+    <Item class="Part" referent="RBX_Espada_0">
+      <Properties>
+        <string name="Name">Handle</string>
+        <Vector3 name="size">
+          <X>0.28</X>
+          <Y>1.15</Y>
+          <Z>0.28</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4280342978</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX_Espada_1">
+      <Properties>
+        <string name="Name">Pommel</string>
+        <Vector3 name="size">
+          <X>0.48</X>
+          <Y>0.34</Y>
+          <Z>0.42</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>-0.73</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294926952</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w1">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_1</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Espada_2">
+      <Properties>
+        <string name="Name">Guard</string>
+        <Vector3 name="size">
+          <X>1.7</X>
+          <Y>0.25</Y>
+          <Z>0.4</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.68</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w2">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_2</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Espada_3">
+      <Properties>
+        <string name="Name">Blade</string>
+        <Vector3 name="size">
+          <X>0.66</X>
+          <Y>2.7</Y>
+          <Z>0.16</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>2.15</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4289325556</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w3">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_3</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="WedgePart" referent="RBX_Espada_4">
+      <Properties>
+        <string name="Name">BladePointLeft</string>
+        <Vector3 name="size">
+          <X>0.16</X>
+          <Y>0.65</Y>
+          <Z>0.33</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-0.165</X>
+          <Y>3.82</Y>
+          <Z>0</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>-1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4289325556</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w4">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_4</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="WedgePart" referent="RBX_Espada_5">
+      <Properties>
+        <string name="Name">BladePointRight</string>
+        <Vector3 name="size">
+          <X>0.16</X>
+          <Y>0.65</Y>
+          <Z>0.33</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.165</X>
+          <Y>3.82</Y>
+          <Z>0</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>-1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4289325556</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w5">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_5</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Espada_6">
+      <Properties>
+        <string name="Name">BladeRidge</string>
+        <Vector3 name="size">
+          <X>0.16</X>
+          <Y>2.55</Y>
+          <Z>0.08</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>2.15</Y>
+          <Z>-0.11</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294963663</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w6">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_6</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Espada_7">
+      <Properties>
+        <string name="Name">GripBand</string>
+        <Vector3 name="size">
+          <X>0.31</X>
+          <Y>0.09</Y>
+          <Z>0.31</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>-0.4</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w7">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_7</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Espada_8">
+      <Properties>
+        <string name="Name">GripBand</string>
+        <Vector3 name="size">
+          <X>0.31</X>
+          <Y>0.09</Y>
+          <Z>0.31</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>-0.13</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w8">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_8</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Espada_9">
+      <Properties>
+        <string name="Name">GripBand</string>
+        <Vector3 name="size">
+          <X>0.31</X>
+          <Y>0.09</Y>
+          <Z>0.31</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.14</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w9">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_9</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Espada_10">
+      <Properties>
+        <string name="Name">GripBand</string>
+        <Vector3 name="size">
+          <X>0.31</X>
+          <Y>0.09</Y>
+          <Z>0.31</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.41</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Espada_w10">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Espada_0</Ref>
+          <Ref name="Part1">RBX_Espada_10</Ref>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>

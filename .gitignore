@@ -1,0 +1,7 @@
+# Large local asset archives
+/Full.zip
+/assets/SEE_OR_DIE_PAQUETE_VISUAL_NUEVO_2026-11-01.zip
+
+# Python caches
+__pycache__/
+*.py[cod]

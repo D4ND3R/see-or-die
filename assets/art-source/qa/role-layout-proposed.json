@@ -1,0 +1,178 @@
+{
+  "RoleBlind.png": {
+    "crop": [
+      0,
+      58,
+      1241,
+      1254
+    ],
+    "size": [
+      668,
+      644
+    ],
+    "position": [
+      156,
+      166
+    ]
+  },
+  "RoleSurvivor.png": {
+    "crop": [
+      0,
+      16,
+      1240,
+      1222
+    ],
+    "size": [
+      589,
+      572
+    ],
+    "position": [
+      230,
+      192
+    ]
+  },
+  "RoleKing.png": {
+    "crop": [
+      0,
+      4,
+      1238,
+      1254
+    ],
+    "size": [
+      710,
+      717
+    ],
+    "position": [
+      174,
+      102
+    ]
+  },
+  "RoleChallenger.png": {
+    "crop": [
+      22,
+      22,
+      1238,
+      1208
+    ],
+    "size": [
+      716,
+      698
+    ],
+    "position": [
+      146,
+      142
+    ]
+  },
+  "RoleTagIt.png": {
+    "crop": [
+      25,
+      16,
+      1252,
+      1254
+    ],
+    "size": [
+      686,
+      692
+    ],
+    "position": [
+      182,
+      72
+    ]
+  },
+  "RoleTagRunner.png": {
+    "crop": [
+      0,
+      80,
+      1248,
+      1236
+    ],
+    "size": [
+      619,
+      573
+    ],
+    "position": [
+      217,
+      199
+    ]
+  },
+  "RoleJuggernaut.png": {
+    "crop": [
+      0,
+      41,
+      1236,
+      1216
+    ],
+    "size": [
+      852,
+      810
+    ],
+    "position": [
+      96,
+      142
+    ]
+  },
+  "RoleInfected.png": {
+    "crop": [
+      0,
+      17,
+      1234,
+      1254
+    ],
+    "size": [
+      681,
+      683
+    ],
+    "position": [
+      158,
+      132
+    ]
+  },
+  "RoleTeamRed.png": {
+    "crop": [
+      0,
+      19,
+      1244,
+      1254
+    ],
+    "size": [
+      670,
+      665
+    ],
+    "position": [
+      169,
+      137
+    ]
+  },
+  "RoleTeamBlue.png": {
+    "crop": [
+      0,
+      26,
+      1226,
+      1220
+    ],
+    "size": [
+      622,
+      606
+    ],
+    "position": [
+      198,
+      165
+    ]
+  },
+  "RoleFreeForAll.png": {
+    "crop": [
+      0,
+      25,
+      1222,
+      1254
+    ],
+    "size": [
+      650,
+      654
+    ],
+    "position": [
+      185,
+      132
+    ]
+  }
+}

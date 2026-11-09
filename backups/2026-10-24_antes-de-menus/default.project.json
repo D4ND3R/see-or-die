@@ -1,0 +1,31 @@
+{
+  "name": "proyectgame",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "MovementShared": {
+        "$path": "src/ReplicatedStorage/MovementShared"
+      }
+    },
+    "ServerScriptService": {
+      "MovementSanity": {
+        "$path": "src/ServerScriptService/MovementSanity.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "EnableMouseLockOption": false
+      },
+      "StarterPlayerScripts": {
+        "CustomMovementController": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/CustomMovementController"
+        }
+      },
+      "StarterCharacterScripts": {
+        "Animate": {
+          "$path": "src/StarterPlayer/StarterCharacterScripts/Animate.client.lua"
+        }
+      }
+    }
+  }
+}

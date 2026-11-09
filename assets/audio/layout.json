@@ -1,0 +1,266 @@
+{
+  "comment": "Generado por tools/assets/build_audio.py. Tiempos en segundos dentro de cada archivo.",
+  "files": {
+    "Sfx": {
+      "file": "ECHO_SFX.wav",
+      "length": 58.559
+    },
+    "Music": {
+      "file": "ECHO_Musica.mp3",
+      "length": 344.87
+    },
+    "Stage1": {
+      "file": "ECHO_Stage1.ogg",
+      "length": 41.14
+    },
+    "Stage2": {
+      "file": "ECHO_Stage2.ogg",
+      "length": 56.1
+    },
+    "BossFight": {
+      "file": "ECHO_BossFight.ogg",
+      "length": 71.72
+    }
+  },
+  "sfx": {
+    "Whistle": {
+      "start": 0.35,
+      "length": 0.75
+    },
+    "WhistleWarning": {
+      "start": 1.45,
+      "length": 0.8
+    },
+    "Decoy": {
+      "start": 2.5999,
+      "length": 0.65
+    },
+    "Dash": {
+      "start": 3.5999,
+      "length": 0.43
+    },
+    "Leap": {
+      "start": 4.3799,
+      "length": 0.8
+    },
+    "Adrenaline": {
+      "start": 5.5299,
+      "length": 0.65
+    },
+    "StealthOn": {
+      "start": 6.5298,
+      "length": 0.9
+    },
+    "StealthOff": {
+      "start": 7.7798,
+      "length": 0.85
+    },
+    "ShieldOn": {
+      "start": 8.9798,
+      "length": 0.8
+    },
+    "ShieldBreak": {
+      "start": 10.1298,
+      "length": 0.9
+    },
+    "Echo": {
+      "start": 11.3798,
+      "length": 1.15
+    },
+    "Reveal": {
+      "start": 12.8797,
+      "length": 1.7
+    },
+    "Lunge": {
+      "start": 14.9297,
+      "length": 1.4
+    },
+    "BlindVision": {
+      "start": 16.6797,
+      "length": 1.5
+    },
+    "SwordSwing1": {
+      "start": 18.5297,
+      "length": 0.29
+    },
+    "SwordSwing2": {
+      "start": 19.1696,
+      "length": 0.37
+    },
+    "SwordHit": {
+      "start": 19.8896,
+      "length": 0.48
+    },
+    "StaffSwing": {
+      "start": 20.7196,
+      "length": 0.32
+    },
+    "StaffHit": {
+      "start": 21.3896,
+      "length": 0.58
+    },
+    "FootstepStone1": {
+      "start": 22.3195,
+      "length": 0.18
+    },
+    "FootstepStone2": {
+      "start": 22.8495,
+      "length": 0.2
+    },
+    "FootstepGrass": {
+      "start": 23.3995,
+      "length": 0.25
+    },
+    "FootstepWood": {
+      "start": 23.9995,
+      "length": 0.24
+    },
+    "Jump": {
+      "start": 24.5895,
+      "length": 0.37
+    },
+    "LandSoft": {
+      "start": 25.3094,
+      "length": 0.25
+    },
+    "LandHard": {
+      "start": 25.9094,
+      "length": 0.5
+    },
+    "Elimination": {
+      "start": 26.7594,
+      "length": 0.95
+    },
+    "SpawnArrival": {
+      "start": 28.0594,
+      "length": 1.2
+    },
+    "RoundStart": {
+      "start": 29.6093,
+      "length": 1.1
+    },
+    "RoundEnd": {
+      "start": 31.0593,
+      "length": 1.2
+    },
+    "CountdownBeep": {
+      "start": 32.6093,
+      "length": 0.2
+    },
+    "Victory": {
+      "start": 33.1593,
+      "length": 1.6
+    },
+    "Defeat": {
+      "start": 35.1093,
+      "length": 1.3
+    },
+    "MapVote": {
+      "start": 36.7592,
+      "length": 0.22
+    },
+    "UIHover": {
+      "start": 37.3292,
+      "length": 0.09
+    },
+    "UIPress": {
+      "start": 37.7692,
+      "length": 0.13
+    },
+    "UIPanelOpen": {
+      "start": 38.2492,
+      "length": 0.35
+    },
+    "UIPanelClose": {
+      "start": 38.9491,
+      "length": 0.3
+    },
+    "UITab": {
+      "start": 39.5991,
+      "length": 0.15
+    },
+    "UIEquip": {
+      "start": 40.0991,
+      "length": 0.8
+    },
+    "UIDenied": {
+      "start": 41.2491,
+      "length": 0.44
+    },
+    "UIReady": {
+      "start": 42.039,
+      "length": 0.85
+    },
+    "UICountdown": {
+      "start": 43.239,
+      "length": 0.17
+    },
+    "UIRound": {
+      "start": 43.759,
+      "length": 0.6
+    },
+    "UIHealth": {
+      "start": 44.709,
+      "length": 0.8
+    },
+    "LobbyAmbience": {
+      "start": 45.859,
+      "length": 6.0,
+      "looped": true
+    },
+    "MapAmbience": {
+      "start": 52.2089,
+      "length": 6.0,
+      "looped": true
+    }
+  },
+  "music": {
+    "WhistlewoodPlaza": {
+      "start": 1.0,
+      "length": 73.8461,
+      "title": "Whistlewood Plaza"
+    },
+    "PickAPlayground": {
+      "start": 75.8461,
+      "length": 48.8136,
+      "title": "Pick a Playground"
+    },
+    "HideAndGiggle": {
+      "start": 125.6597,
+      "length": 58.1818,
+      "title": "Hide & Giggle"
+    },
+    "FootstepsInTheFog": {
+      "start": 184.8415,
+      "length": 51.4286,
+      "title": "Footsteps in the Fog"
+    },
+    "EyesWideOpen": {
+      "start": 237.2701,
+      "length": 48.0,
+      "title": "Eyes Wide Open"
+    },
+    "OneMoreRound": {
+      "start": 286.2701,
+      "length": 57.6,
+      "title": "One More Round"
+    }
+  },
+  "external": {
+    "Stage1": {
+      "file": "ECHO_Stage1.ogg",
+      "title": "Stage 1 (Juhani Junkala, CC0)",
+      "length": 41.14
+    },
+    "Stage2": {
+      "file": "ECHO_Stage2.ogg",
+      "title": "Stage 2 (Juhani Junkala, CC0)",
+      "length": 56.1
+    },
+    "BossFight": {
+      "file": "ECHO_BossFight.ogg",
+      "title": "Boss Fight (Juhani Junkala, CC0)",
+      "length": 71.72
+    }
+  }
+}

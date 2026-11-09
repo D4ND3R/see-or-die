@@ -1,0 +1,20 @@
+[
+  {
+    "group": "ui",
+    "key": "CharacterBlind",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "subject": "one full-body original classic blocky R6 cartoon hunter wearing a coral hoodie, indigo blindfold tied behind the head, navy trousers and chunky gold sneakers; listening pose with one hand cupped by the ear and a chunky turquoise hammer held low in the other hand; charming determined expression, entire body visible, isolated transparent cutout",
+    "prompt": "Use case: stylized-concept. Create exactly one new original character illustration for SEE OR DIE, a colorful Roblox hide-and-seek cartoon game. Bold playful angular-soft cartoon; very thick midnight-indigo #182445 outlines; saturated turquoise #20D9C2, warm golden yellow #FFCC46, coral #FF6268, electric violet #9364FF; simple two-tone cel shading and broad cream #FFF1CF highlights; sticker-like depth, crisp simple silhouettes readable at 32px; no photographic texture, no fine detail, no background tile, no watermark. Subject: one full-body original classic blocky R6 cartoon hunter wearing a coral hoodie, indigo blindfold tied behind the head, navy trousers and chunky gold sneakers; listening pose with one hand cupped by the ear and a chunky turquoise hammer held low in the other hand; charming determined expression, entire body visible, isolated transparent cutout. No text, no lettering, no badge, no background. Genuine transparent alpha background with 9 percent clear safety margin on all four sides. Keep classic six-part blocky proportions and mitten-like block hands. Square composition. No existing art or reference images."
+  },
+  {
+    "group": "ui",
+    "key": "CharacterSurvivor",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "subject": "one full-body original classic blocky R6 cartoon survivor wearing a turquoise jacket, navy trousers and coral sneakers; leaning forward in a playful escaping pose while holding a small golden whistle near the mouth; expressive surprised face and swept chunky indigo hair; entire body visible, isolated transparent cutout",
+    "prompt": "Use case: stylized-concept. Create exactly one new original character illustration for SEE OR DIE, a colorful Roblox hide-and-seek cartoon game. Bold playful angular-soft cartoon; very thick midnight-indigo #182445 outlines; saturated turquoise #20D9C2, warm golden yellow #FFCC46, coral #FF6268, electric violet #9364FF; simple two-tone cel shading and broad cream #FFF1CF highlights; sticker-like depth, crisp simple silhouettes readable at 32px; no photographic texture, no fine detail, no background tile, no watermark. Subject: one full-body original classic blocky R6 cartoon survivor wearing a turquoise jacket, navy trousers and coral sneakers; leaning forward in a playful escaping pose while holding a small golden whistle near the mouth; expressive surprised face and swept chunky indigo hair; entire body visible, isolated transparent cutout. No text, no lettering, no badge, no background. Genuine transparent alpha background with 9 percent clear safety margin on all four sides. Keep classic six-part blocky proportions and mitten-like block hands. Square composition. No existing art or reference images."
+  }
+]

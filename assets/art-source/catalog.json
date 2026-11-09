@@ -1,0 +1,1089 @@
+[
+  {
+    "name": "MenuBlind.png",
+    "group": "B",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-7ed3eb85-e2f1-40b9-8574-bd4fb59c85ef.png"
+  },
+  {
+    "name": "MenuSurvivor.png",
+    "group": "B",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-236dc6a4-e994-4701-b924-a9ab8eae272a.png"
+  },
+  {
+    "name": "WeaponSword.png",
+    "group": "F",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-f9b880d4-a068-4500-8908-2c9234c71c6a.png"
+  },
+  {
+    "name": "Logo.png",
+    "group": "A",
+    "width": 1024,
+    "height": 512,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-c9f942e9-6247-40aa-bb98-bde35a3ded51.png"
+  },
+  {
+    "name": "LogoSmall.png",
+    "group": "A",
+    "width": 512,
+    "height": 256,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-c9018ea6-0efc-4ed4-9c4f-17dc921fd4bd.png"
+  },
+  {
+    "name": "RoleBlind.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-77ecb13e-681a-4ff7-8bdd-7862d1e4f84f.png"
+  },
+  {
+    "name": "RoleSurvivor.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-eb96d99b-9e56-4caa-92e5-c62f4d039ff2.png"
+  },
+  {
+    "name": "RoleKing.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-d7d1c765-eaf4-4c55-bd2c-0124cae16f72.png"
+  },
+  {
+    "name": "RoleChallenger.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-01c47346-2320-4677-86aa-df9309293775.png"
+  },
+  {
+    "name": "RoleTagIt.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-398ab651-dae5-4e0f-ab03-a8282717b6be.png"
+  },
+  {
+    "name": "RoleTagRunner.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-5a2e018a-37d4-4683-88ca-fccce33d715b.png"
+  },
+  {
+    "name": "RoleJuggernaut.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-50abdaf4-5366-48da-a88d-d09f6af19c76.png"
+  },
+  {
+    "name": "RoleInfected.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-33907112-1557-41dd-9485-67aef5c7c593.png"
+  },
+  {
+    "name": "RoleTeamRed.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-81a62ccc-e64a-41e0-94be-59a614c61622.png"
+  },
+  {
+    "name": "RoleTeamBlue.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-91f78dd4-d70f-4b24-93d8-ba6fdd27cabb.png"
+  },
+  {
+    "name": "RoleFreeForAll.png",
+    "group": "C",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "source": "C:\\Users\\d4nd3r\\.codex\\generated_images\\01a171f7-ded3-7700-8309-8a2e05065d63\\exec-dea4be6a-e43f-4f50-8a43-8efd68d99c00.png"
+  },
+  {
+    "name": "AbilityDecoy.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityLeap.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityStealth.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityAdrenaline.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityHeal.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityGrapple.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityBlink.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityShield.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityParry.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityGhost.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityLunge.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityMine.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityScream.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityStomp.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityReveal.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilitySelfDestruct.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityTerminator.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityJuggernautCharge.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityJuggernautSmash.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "AbilityJuggernautRoar.png",
+    "group": "D",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "ModeClassic.png",
+    "group": "E",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "ModeBannerClassic.png",
+    "group": "E",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "ModeInfection.png",
+    "group": "E",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "ModeBannerInfection.png",
+    "group": "E",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "ModeJuggernaut.png",
+    "group": "E",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "ModeBannerJuggernaut.png",
+    "group": "E",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "ModeFreeForAll.png",
+    "group": "E",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "ModeBannerFreeForAll.png",
+    "group": "E",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "ModeKing.png",
+    "group": "E",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "ModeBannerKing.png",
+    "group": "E",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "ModeTag.png",
+    "group": "E",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "ModeBannerTag.png",
+    "group": "E",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "ModeTeams.png",
+    "group": "E",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "ModeBannerTeams.png",
+    "group": "E",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "WeaponFists.png",
+    "group": "F",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "WeaponStaff.png",
+    "group": "F",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "WeaponHammer.png",
+    "group": "F",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "WeaponShotgun.png",
+    "group": "F",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "WeaponBazooka.png",
+    "group": "F",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinOriginal.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinWood.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinCoal.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinIce.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinBubblegum.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinNeon.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinLava.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinSausage.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinGalaxy.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinGold.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinDiamond.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinRainbow.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SkinVipGold.png",
+    "group": "G",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteWave.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmotePoint.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteLaugh.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteCheer.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteDance1.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteDance1B.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteDance1C.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteDance2.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteDance2B.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteDance2C.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteDance3.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteDance3B.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteDance3C.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteFlex.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteSit.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "EmoteSpin.png",
+    "group": "H",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "TeamBlind.png",
+    "group": "I",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "TeamSurvivor.png",
+    "group": "I",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "TeamRed.png",
+    "group": "I",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "TeamBlue.png",
+    "group": "I",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "TeamKing.png",
+    "group": "I",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "TeamChallenger.png",
+    "group": "I",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "TeamSolo.png",
+    "group": "I",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "TeamLobby.png",
+    "group": "I",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SpinSurvivor.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SpinSurvivorPremium.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SpinBlind.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SpinBlindPremium.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SpinSkin.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SpinSkinPremium.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "PassVip.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "PassThreeAbilities.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "PassEmoteSlots.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "PassEmotePack.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "PassCoins2x.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "CoinPack1.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "CoinPack2.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "CoinPack3.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "CoinPack4.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "BoostSmall.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "BoostMedium.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "BoostBig.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "DailyShop.png",
+    "group": "J",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "PassBannerVip.png",
+    "group": "J",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "PassBannerThreeAbilities.png",
+    "group": "J",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "PassBannerEmoteSlots.png",
+    "group": "J",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "PassBannerEmotePack.png",
+    "group": "J",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "PassBannerCoins2x.png",
+    "group": "J",
+    "width": 1024,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "SideMenu.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SideShop.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SidePlaying.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SideResting.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SideSpectate.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SideLobby.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SideSettings.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SettingMusic.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SettingSfx.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SettingSensitivity.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SettingFov.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SettingSprint.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SettingCameraFx.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SettingVfx.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "SettingUiFx.png",
+    "group": "K",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "RarityCommon.png",
+    "group": "K",
+    "width": 128,
+    "height": 128,
+    "transparent": true
+  },
+  {
+    "name": "RarityUncommon.png",
+    "group": "K",
+    "width": 128,
+    "height": 128,
+    "transparent": true
+  },
+  {
+    "name": "RarityRare.png",
+    "group": "K",
+    "width": 128,
+    "height": 128,
+    "transparent": true
+  },
+  {
+    "name": "RarityEpic.png",
+    "group": "K",
+    "width": 128,
+    "height": 128,
+    "transparent": true
+  },
+  {
+    "name": "RarityLegendary.png",
+    "group": "K",
+    "width": 128,
+    "height": 128,
+    "transparent": true
+  },
+  {
+    "name": "RibbonVictory.png",
+    "group": "K",
+    "width": 1024,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "RibbonDefeat.png",
+    "group": "K",
+    "width": 1024,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "RibbonDraw.png",
+    "group": "K",
+    "width": 1024,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "GameIcon.png",
+    "group": "A",
+    "width": 512,
+    "height": 512,
+    "transparent": false
+  },
+  {
+    "name": "Thumbnail1.png",
+    "group": "A",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false
+  },
+  {
+    "name": "Thumbnail2.png",
+    "group": "A",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false
+  },
+  {
+    "name": "Thumbnail3.png",
+    "group": "A",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false
+  },
+  {
+    "name": "LoadingBackground.png",
+    "group": "B",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false
+  },
+  {
+    "name": "MatchLoadingBackground.png",
+    "group": "B",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false
+  },
+  {
+    "name": "MapOcean.png",
+    "group": "B",
+    "width": 1024,
+    "height": 576,
+    "transparent": false
+  },
+  {
+    "name": "MapDesert.png",
+    "group": "B",
+    "width": 1024,
+    "height": 576,
+    "transparent": false
+  },
+  {
+    "name": "Footprint.png",
+    "group": "L",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "EchoRing.png",
+    "group": "L",
+    "width": 512,
+    "height": 512,
+    "transparent": true
+  },
+  {
+    "name": "SoundWave.png",
+    "group": "L",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "PanelStripes.png",
+    "group": "L",
+    "width": 256,
+    "height": 256,
+    "transparent": true
+  },
+  {
+    "name": "FloorLobby.png",
+    "group": "L",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false
+  },
+  {
+    "name": "PodiumTexture.png",
+    "group": "L",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false
+  }
+]

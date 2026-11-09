@@ -1,0 +1,17 @@
+[
+  {
+    "name": "PanelStripes.png",
+    "edge_difference_horizontal": 3.6184895833333335,
+    "edge_difference_vertical": 2.7252604166666665
+  },
+  {
+    "name": "FloorLobby.png",
+    "edge_difference_horizontal": 5.563802083333333,
+    "edge_difference_vertical": 5.291341145833333
+  },
+  {
+    "name": "PodiumTexture.png",
+    "edge_difference_horizontal": 5.628255208333333,
+    "edge_difference_vertical": 2.3323567708333335
+  }
+]

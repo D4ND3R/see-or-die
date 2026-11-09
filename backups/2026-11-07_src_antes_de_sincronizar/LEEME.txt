@@ -1,0 +1,4 @@
+Copia de los archivos de src/ que estaban desactualizados respecto a Studio, guardada el
+2026-11-07 justo antes de sustituirlos por la versión de Studio (Studio manda).
+UICorrectionController.lua ya no existe en Studio (se quitó a propósito: la UI es 100 % Scale);
+se sacó de src/ y solo queda aquí.

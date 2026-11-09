@@ -1,0 +1,1111 @@
+[
+  {
+    "group": "ui",
+    "key": "CardSlate",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/CardSlate.png"
+  },
+  {
+    "group": "ui",
+    "key": "StripSlate",
+    "width": 1024,
+    "height": 192,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/StripSlate.png"
+  },
+  {
+    "group": "ui",
+    "key": "HudHealthFrame",
+    "width": 1024,
+    "height": 128,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/HudHealthFrame.png"
+  },
+  {
+    "group": "ui",
+    "key": "HudHealthFill",
+    "width": 1024,
+    "height": 128,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/HudHealthFill.png"
+  },
+  {
+    "group": "ui",
+    "key": "BarTimeFrame",
+    "width": 1024,
+    "height": 96,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/BarTimeFrame.png"
+  },
+  {
+    "group": "ui",
+    "key": "BarTimeFill",
+    "width": 1024,
+    "height": 96,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/BarTimeFill.png"
+  },
+  {
+    "group": "ui",
+    "key": "ClockFace",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/ClockFace.png"
+  },
+  {
+    "group": "ui",
+    "key": "ClockTicks",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/ClockTicks.png"
+  },
+  {
+    "group": "ui",
+    "key": "GlyphBack",
+    "width": 256,
+    "height": 256,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/GlyphBack.png"
+  },
+  {
+    "group": "ui",
+    "key": "IconArrow",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/IconArrow.png"
+  },
+  {
+    "group": "ui",
+    "key": "ButtonBack",
+    "width": 512,
+    "height": 256,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/ButtonBack.png"
+  },
+  {
+    "group": "ui",
+    "key": "ButtonConfirm",
+    "width": 768,
+    "height": 256,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/ButtonConfirm.png"
+  },
+  {
+    "group": "ui",
+    "key": "PanelResults",
+    "width": 1024,
+    "height": 768,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/PanelResults.png"
+  },
+  {
+    "group": "ui",
+    "key": "IconBlindfold",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/IconBlindfold.png"
+  },
+  {
+    "group": "ui",
+    "key": "IconCamera",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/IconCamera.png"
+  },
+  {
+    "group": "ui",
+    "key": "IconVision",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/IconVision.png"
+  },
+  {
+    "group": "ui",
+    "key": "IconSonar",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/IconSonar.png"
+  },
+  {
+    "group": "ui",
+    "key": "IconShadow",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/IconShadow.png"
+  },
+  {
+    "group": "ui",
+    "key": "IconMountains",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/IconMountains.png"
+  },
+  {
+    "group": "ui",
+    "key": "IconBoombox",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/IconBoombox.png"
+  },
+  {
+    "group": "ui",
+    "key": "IconPistol",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "original-vector",
+    "path": "png/ui/IconPistol.png"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityDecoy",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityDecoy.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityStealth",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityStealth.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityHeal",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityHeal.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityGrapple",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityGrapple.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityBlink",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityBlink.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityParry",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityParry.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityGhost",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityGhost.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityLunge",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityLunge.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityMine",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityMine.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityScream",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityScream.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityStomp",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityStomp.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityReveal",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityReveal.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityTerminator",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityTerminator.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityBrutalCharge",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityBrutalCharge.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityEarthquake",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityEarthquake.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilitySuperJump",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilitySuperJump.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityAdrenaline",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityAdrenaline.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityShield",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityShield.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilitySelfDestruct",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilitySelfDestruct.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityRoar",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityRoar.png",
+    "status": "ready"
+  },
+  {
+    "group": "abilities",
+    "key": "AbilityDash",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/abilities/AbilityDash.png",
+    "status": "ready"
+  },
+  {
+    "group": "ui",
+    "key": "IconWhistle",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/ui/IconWhistle.png",
+    "status": "ready"
+  },
+  {
+    "group": "weapons",
+    "key": "WeaponFists",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/weapons/WeaponFists.png",
+    "status": "ready"
+  },
+  {
+    "group": "weapons",
+    "key": "WeaponStaff",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/weapons/WeaponStaff.png",
+    "status": "ready"
+  },
+  {
+    "group": "weapons",
+    "key": "WeaponSword",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/weapons/WeaponSword.png",
+    "status": "ready"
+  },
+  {
+    "group": "weapons",
+    "key": "WeaponHammer",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/weapons/WeaponHammer.png",
+    "status": "ready"
+  },
+  {
+    "group": "weapons",
+    "key": "WeaponShotgun",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/weapons/WeaponShotgun.png",
+    "status": "ready"
+  },
+  {
+    "group": "weapons",
+    "key": "WeaponRPG",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/weapons/WeaponRPG.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinDefault",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinDefault.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinWood",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinWood.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinCharcoal",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinCharcoal.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinIce",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinIce.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinLava",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinLava.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinNeon",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinNeon.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinBubblegum",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinBubblegum.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinGold",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinGold.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinDiamond",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinDiamond.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinGalaxy",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinGalaxy.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinRainbow",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinRainbow.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinSausage",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinSausage.png",
+    "status": "ready"
+  },
+  {
+    "group": "skins",
+    "key": "SkinVipGold",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/skins/SkinVipGold.png",
+    "status": "ready"
+  },
+  {
+    "group": "modes",
+    "key": "ModeClassic",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/modes/ModeClassic.png",
+    "status": "ready"
+  },
+  {
+    "group": "modes",
+    "key": "ModePureBlindness",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/modes/ModePureBlindness.png",
+    "status": "ready"
+  },
+  {
+    "group": "modes",
+    "key": "ModeTeamBlindness",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/modes/ModeTeamBlindness.png",
+    "status": "ready"
+  },
+  {
+    "group": "modes",
+    "key": "ModeInfection",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/modes/ModeInfection.png",
+    "status": "ready"
+  },
+  {
+    "group": "modes",
+    "key": "ModeJuggernaut",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/modes/ModeJuggernaut.png",
+    "status": "ready"
+  },
+  {
+    "group": "modes",
+    "key": "ModeKing",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/modes/ModeKing.png",
+    "status": "ready"
+  },
+  {
+    "group": "modes",
+    "key": "ModeTag",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/modes/ModeTag.png",
+    "status": "ready"
+  },
+  {
+    "group": "passes",
+    "key": "PassVIP",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/passes/PassVIP.png",
+    "status": "ready"
+  },
+  {
+    "group": "passes",
+    "key": "PassThreeAbilities",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/passes/PassThreeAbilities.png",
+    "status": "ready"
+  },
+  {
+    "group": "passes",
+    "key": "PassDoubleEmotes",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/passes/PassDoubleEmotes.png",
+    "status": "ready"
+  },
+  {
+    "group": "passes",
+    "key": "PassPartyPack",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/passes/PassPartyPack.png",
+    "status": "ready"
+  },
+  {
+    "group": "passes",
+    "key": "PassViralPack",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/passes/PassViralPack.png",
+    "status": "ready"
+  },
+  {
+    "group": "passes",
+    "key": "PassLegendPack",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/passes/PassLegendPack.png",
+    "status": "ready"
+  },
+  {
+    "group": "passes",
+    "key": "PassDoubleCoins",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/passes/PassDoubleCoins.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Coins500",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Coins500.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Coins1500",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Coins1500.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Coins4000",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Coins4000.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Coins10000",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Coins10000.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Boost2x15",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Boost2x15.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Boost2x60",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Boost2x60.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Boost3x30",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Boost3x30.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "SpinSurvivorPremium",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/SpinSurvivorPremium.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "SpinBlindPremium",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/SpinBlindPremium.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "SpinSkinPremium",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/SpinSkinPremium.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "SpinWeaponPremium",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/SpinWeaponPremium.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "SpinEmotePremium",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/SpinEmotePremium.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "DailyRestore",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/DailyRestore.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "DailySkip",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/DailySkip.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Revive",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Revive.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Daily19",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Daily19.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Daily25",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Daily25.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Daily39",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Daily39.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Daily49",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Daily49.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Daily75",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Daily75.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Daily99",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Daily99.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Daily149",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Daily149.png",
+    "status": "ready"
+  },
+  {
+    "group": "products",
+    "key": "Daily199",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/products/Daily199.png",
+    "status": "ready"
+  },
+  {
+    "group": "maps",
+    "key": "MapDesert",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false,
+    "origin": "imagegen-built-in",
+    "path": "png/maps/MapDesert.png",
+    "status": "ready"
+  },
+  {
+    "group": "maps",
+    "key": "MapFloatingIslands",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false,
+    "origin": "imagegen-built-in",
+    "path": "png/maps/MapFloatingIslands.png",
+    "status": "ready"
+  },
+  {
+    "group": "maps",
+    "key": "MapOcean",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false,
+    "origin": "imagegen-built-in",
+    "path": "png/maps/MapOcean.png",
+    "status": "ready"
+  },
+  {
+    "group": "maps",
+    "key": "MapMagicForest",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false,
+    "origin": "imagegen-built-in",
+    "path": "png/maps/MapMagicForest.png",
+    "status": "ready"
+  },
+  {
+    "group": "experience",
+    "key": "GameIcon",
+    "width": 512,
+    "height": 512,
+    "transparent": false,
+    "origin": "imagegen-built-in",
+    "path": "png/experience/GameIcon.png",
+    "status": "ready"
+  },
+  {
+    "group": "experience",
+    "key": "ThumbnailChase",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false,
+    "origin": "imagegen-built-in",
+    "path": "png/experience/ThumbnailChase.png",
+    "status": "ready"
+  },
+  {
+    "group": "experience",
+    "key": "ThumbnailEcho",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false,
+    "origin": "imagegen-built-in",
+    "path": "png/experience/ThumbnailEcho.png",
+    "status": "ready"
+  },
+  {
+    "group": "experience",
+    "key": "ThumbnailParty",
+    "width": 1920,
+    "height": 1080,
+    "transparent": false,
+    "origin": "imagegen-built-in",
+    "path": "png/experience/ThumbnailParty.png",
+    "status": "ready"
+  },
+  {
+    "group": "ui",
+    "key": "CharacterBlind",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/ui/CharacterBlind.png",
+    "status": "ready"
+  },
+  {
+    "group": "ui",
+    "key": "CharacterSurvivor",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "origin": "imagegen-built-in",
+    "path": "png/ui/CharacterSurvivor.png",
+    "status": "ready"
+  },
+  {
+    "group": "ui",
+    "key": "IconKatana",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "new-art-alias",
+    "path": "png/ui/IconKatana.png",
+    "alias_of": "WeaponSword"
+  },
+  {
+    "group": "ui",
+    "key": "IconStaff",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "new-art-alias",
+    "path": "png/ui/IconStaff.png",
+    "alias_of": "WeaponStaff"
+  },
+  {
+    "group": "ui",
+    "key": "IconMace",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "new-art-alias",
+    "path": "png/ui/IconMace.png",
+    "alias_of": "WeaponHammer"
+  },
+  {
+    "group": "ui",
+    "key": "IconFists",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "origin": "new-art-alias",
+    "path": "png/ui/IconFists.png",
+    "alias_of": "WeaponFists"
+  }
+]

@@ -1,0 +1,10091 @@
+{
+  "version": 2,
+  "gameplay": 35,
+  "ui": 15,
+  "uploadState": "NOT UPLOADED: fill your own IDs",
+  "presets": [
+    {
+      "number": 1,
+      "id": "PunchImpact",
+      "title": "Puñetazo",
+      "description": "Golpe crema con rayos coral y chispas",
+      "category": "combat",
+      "recipe": "impact",
+      "duration": 0.5,
+      "primary": "#FFD447",
+      "secondary": "#FF6864",
+      "sfx": "punch_hit_01",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.1275,
+            0.15
+          ],
+          "size": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.2975,
+            0.35
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "diamonds",
+          "count": 9,
+          "delay": 0.025,
+          "life": [
+            0.34,
+            0.4
+          ],
+          "size": [
+            [
+              0,
+              0.0875
+            ],
+            [
+              0.12,
+              0.35
+            ],
+            [
+              1,
+              0.13999999999999999
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            7.199999999999999,
+            12
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 2,
+      "id": "HeavyPunch",
+      "title": "Puño cargado",
+      "description": "Anillo doble, núcleo y esquirlas grandes",
+      "category": "combat",
+      "recipe": "heavy",
+      "duration": 0.8,
+      "primary": "#FF9257",
+      "secondary": "#FFF3D9",
+      "sfx": "punch_heavy",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.187,
+            0.22
+          ],
+          "size": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.5525,
+            0.65
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.09,
+          "life": [
+            0.4675,
+            0.55
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "diamonds",
+          "count": 18,
+          "delay": 0,
+          "life": [
+            0.5525,
+            0.65
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              0.12,
+              0.6
+            ],
+            [
+              1,
+              0.24
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            9,
+            15
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 3,
+      "id": "MaceSlam",
+      "title": "Mazo: impacto",
+      "description": "Onda rasante con fragmentos voxel",
+      "category": "combat",
+      "recipe": "slam",
+      "duration": 1.1,
+      "primary": "#77DDF0",
+      "secondary": "#546BBF",
+      "sfx": "mace_slam",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "smoke",
+          "count": 10,
+          "delay": 0.04,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.25
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.4
+            ],
+            [
+              0.25,
+              0.35
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            4.2,
+            7
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            -3,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0
+        },
+        {
+          "texture": "diamonds",
+          "count": 16,
+          "delay": 0,
+          "life": [
+            0.595,
+            0.7
+          ],
+          "size": [
+            [
+              0,
+              0.175
+            ],
+            [
+              0.12,
+              0.7
+            ],
+            [
+              1,
+              0.27999999999999997
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            9.6,
+            16
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            -22,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 4,
+      "id": "KatanaSlash",
+      "title": "Katana: corte",
+      "description": "Arco cian que recorre el tajo",
+      "category": "combat",
+      "recipe": "slash",
+      "duration": 0.5,
+      "primary": "#AAFCFF",
+      "secondary": "#34BCD8",
+      "sfx": "katana_swing_01",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "slash",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.1955,
+            0.23
+          ],
+          "size": [
+            [
+              0,
+              1.5
+            ],
+            [
+              0.12,
+              6
+            ],
+            [
+              1,
+              2.4000000000000004
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            -35,
+            -35
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "speed",
+          "count": 7,
+          "delay": 0,
+          "life": [
+            0.255,
+            0.3
+          ],
+          "size": [
+            [
+              0,
+              0.375
+            ],
+            [
+              0.12,
+              1.5
+            ],
+            [
+              1,
+              0.6000000000000001
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            7.199999999999999,
+            12
+          ],
+          "spread": 18,
+          "rotation": [
+            90,
+            90
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 5,
+      "id": "KatanaCross",
+      "title": "Katana: cruz",
+      "description": "Dos arcos cruzados y punto de contacto",
+      "category": "combat",
+      "recipe": "cross",
+      "duration": 0.65,
+      "primary": "#E8FCFF",
+      "secondary": "#FF91B1",
+      "sfx": "katana_hit",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "blade",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.255,
+            0.3
+          ],
+          "size": [
+            [
+              0,
+              1.5
+            ],
+            [
+              0.12,
+              6
+            ],
+            [
+              1,
+              2.4000000000000004
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            45,
+            45
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "blade",
+          "count": 1,
+          "delay": 0.07,
+          "life": [
+            0.255,
+            0.3
+          ],
+          "size": [
+            [
+              0,
+              1.5
+            ],
+            [
+              0.12,
+              6
+            ],
+            [
+              1,
+              2.4000000000000004
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            -45,
+            -45
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0.08,
+          "life": [
+            0.14450000000000002,
+            0.17
+          ],
+          "size": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 6,
+      "id": "PistolMuzzle",
+      "title": "Pistola: fogonazo",
+      "description": "Estrella breve orientada al disparo",
+      "category": "combat",
+      "recipe": "muzzle",
+      "duration": 0.22,
+      "primary": "#FFF4B3",
+      "secondary": "#FFA45D",
+      "sfx": "pistol_shot_01",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "muzzle",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.0765,
+            0.09
+          ],
+          "size": [
+            [
+              0,
+              0.625
+            ],
+            [
+              0.12,
+              2.5
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.9
+        },
+        {
+          "texture": "sparkle",
+          "count": 4,
+          "delay": 0,
+          "life": [
+            0.153,
+            0.18
+          ],
+          "size": [
+            [
+              0,
+              0.03
+            ],
+            [
+              0.12,
+              0.12
+            ],
+            [
+              1,
+              0.048
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            7.199999999999999,
+            12
+          ],
+          "spread": 12,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 7,
+      "id": "BulletImpact",
+      "title": "Bala: impacto",
+      "description": "Destello direccional y fragmentos",
+      "category": "combat",
+      "recipe": "bullet",
+      "duration": 0.45,
+      "primary": "#FFF3DB",
+      "secondary": "#FFD447",
+      "sfx": "bullet_hit_metal",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.085,
+            0.1
+          ],
+          "size": [
+            [
+              0,
+              1.5
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        },
+        {
+          "texture": "speed",
+          "count": 7,
+          "delay": 0,
+          "life": [
+            0.2125,
+            0.25
+          ],
+          "size": [
+            [
+              0,
+              0.225
+            ],
+            [
+              0.12,
+              0.9
+            ],
+            [
+              1,
+              0.36000000000000004
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            8.4,
+            14
+          ],
+          "spread": 65,
+          "rotation": [
+            90,
+            90
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "smoke",
+          "count": 2,
+          "delay": 0.04,
+          "life": [
+            0.255,
+            0.3
+          ],
+          "size": [
+            [
+              0,
+              0.25
+            ],
+            [
+              1,
+              0.7
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.4
+            ],
+            [
+              0.25,
+              0.35
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            1.2,
+            2
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 8,
+      "id": "StaffCast",
+      "title": "Bastón: conjuro",
+      "description": "Remolino giratorio, aro expansivo y motas ascendentes.",
+      "category": "combat",
+      "recipe": "cast",
+      "duration": 1.2,
+      "primary": "#BAA3FF",
+      "secondary": "#75E2EF",
+      "sfx": "staff_cast",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "swirl",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.85,
+            1
+          ],
+          "size": [
+            [
+              0,
+              1.25
+            ],
+            [
+              0.12,
+              5
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            110,
+            110
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.1,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 16,
+          "delay": 0,
+          "life": [
+            1.02,
+            1.2
+          ],
+          "size": [
+            [
+              0,
+              0.1125
+            ],
+            [
+              0.12,
+              0.45
+            ],
+            [
+              1,
+              0.18000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            1.7999999999999998,
+            3
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            7,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 9,
+      "id": "BranchSweep",
+      "title": "Rama: barrido",
+      "description": "Arco de hojas y astillas verdes",
+      "category": "combat",
+      "recipe": "branch",
+      "duration": 0.65,
+      "primary": "#9AE77B",
+      "secondary": "#C58D57",
+      "sfx": "branch_swing",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "slash",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.255,
+            0.3
+          ],
+          "size": [
+            [
+              0,
+              1.25
+            ],
+            [
+              0.12,
+              5
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            -20,
+            -20
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "leaf",
+          "count": 6,
+          "delay": 0,
+          "life": [
+            0.51,
+            0.6
+          ],
+          "size": [
+            [
+              0,
+              0.175
+            ],
+            [
+              0.12,
+              0.7
+            ],
+            [
+              1,
+              0.27999999999999997
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            4.2,
+            7
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            -8,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "bakedColor": true
+        },
+        {
+          "texture": "diamonds",
+          "count": 5,
+          "delay": 0,
+          "life": [
+            0.34,
+            0.4
+          ],
+          "size": [
+            [
+              0,
+              0.075
+            ],
+            [
+              0.12,
+              0.3
+            ],
+            [
+              1,
+              0.12
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            5.3999999999999995,
+            9
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 10,
+      "id": "WhistlePing",
+      "title": "Silbido: señal",
+      "description": "Tres ondas cian localizan la fuente",
+      "category": "blind",
+      "recipe": "whistle",
+      "duration": 1.25,
+      "primary": "#7CE9F5",
+      "secondary": "#FFF3D9",
+      "sfx": "whistle_call",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.5525,
+            0.65
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.16,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.32,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.136,
+            0.16
+          ],
+          "size": [
+            [
+              0,
+              0.7
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 11,
+      "id": "SonarPulse",
+      "title": "Sonar",
+      "description": "Tres anillos expansivos de alcance visual",
+      "category": "blind",
+      "recipe": "sonar",
+      "duration": 1.5,
+      "primary": "#30DAE8",
+      "secondary": "#DAFFAA",
+      "sfx": "sonar_ping",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.935,
+            1.1
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.14,
+          "life": [
+            1.02,
+            1.2
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              14
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.28,
+          "life": [
+            1.105,
+            1.3
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              19
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "scan",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.34,
+            0.4
+          ],
+          "size": [
+            [
+              0,
+              0.75
+            ],
+            [
+              0.12,
+              3
+            ],
+            [
+              1,
+              1.2000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.6
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 12,
+      "id": "FootstepNoise",
+      "title": "Pisada sonora",
+      "description": "Pequeño diamante y anillo en el suelo",
+      "category": "movement",
+      "recipe": "step",
+      "duration": 0.5,
+      "primary": "#D6ECF4",
+      "secondary": "#738EAE",
+      "sfx": "footstep_stone_01",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.23800000000000002,
+            0.28
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "diamonds",
+          "count": 3,
+          "delay": 0,
+          "life": [
+            0.23800000000000002,
+            0.28
+          ],
+          "size": [
+            [
+              0,
+              0.05
+            ],
+            [
+              0.12,
+              0.2
+            ],
+            [
+              1,
+              0.08000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            1.2,
+            2
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 13,
+      "id": "DashBurst",
+      "title": "Dash",
+      "description": "Líneas de velocidad y estela de rombos",
+      "category": "movement",
+      "recipe": "dash",
+      "duration": 0.6,
+      "primary": "#60DBF3",
+      "secondary": "#FFF3D9",
+      "sfx": "dash_whoosh",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "speed",
+          "count": 12,
+          "delay": 0,
+          "life": [
+            0.34,
+            0.4
+          ],
+          "size": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.12,
+              2
+            ],
+            [
+              1,
+              0.8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            13.799999999999999,
+            23
+          ],
+          "spread": 18,
+          "rotation": [
+            90,
+            90
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "diamonds",
+          "count": 8,
+          "delay": 0,
+          "life": [
+            0.34,
+            0.4
+          ],
+          "size": [
+            [
+              0,
+              0.0875
+            ],
+            [
+              0.12,
+              0.35
+            ],
+            [
+              1,
+              0.13999999999999999
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            9.6,
+            16
+          ],
+          "spread": 30,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.2975,
+            0.35
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 14,
+      "id": "DodgeAfterimage",
+      "title": "Esquiva",
+      "description": "Barrido curvo y trazos translúcidos de esquiva.",
+      "category": "movement",
+      "recipe": "dodge",
+      "duration": 0.75,
+      "primary": "#95ADF5",
+      "secondary": "#D6F5FF",
+      "sfx": "dodge_swish",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "swirl",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.4675,
+            0.55
+          ],
+          "size": [
+            [
+              0,
+              1
+            ],
+            [
+              0.12,
+              4
+            ],
+            [
+              1,
+              1.6
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -100,
+            -100
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "speed",
+          "count": 6,
+          "delay": 0,
+          "life": [
+            0.4675,
+            0.55
+          ],
+          "size": [
+            [
+              0,
+              0.625
+            ],
+            [
+              0.12,
+              2.5
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.5
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            6.6,
+            11
+          ],
+          "spread": 18,
+          "rotation": [
+            90,
+            90
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 15,
+      "id": "SpringJump",
+      "title": "Salto resorte",
+      "description": "Tres ondas escalonadas y líneas ascendentes; sin geometría helicoidal.",
+      "category": "movement",
+      "recipe": "spring",
+      "duration": 0.95,
+      "primary": "#ADFA65",
+      "secondary": "#FFF3D9",
+      "sfx": "spring_boing",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.34,
+            0.4
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.09,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.18,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            2,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "speed",
+          "count": 7,
+          "delay": 0,
+          "life": [
+            0.51,
+            0.6
+          ],
+          "size": [
+            [
+              0,
+              0.275
+            ],
+            [
+              0.12,
+              1.1
+            ],
+            [
+              1,
+              0.44000000000000006
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            6,
+            10
+          ],
+          "spread": 20,
+          "rotation": [
+            90,
+            90
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 16,
+      "id": "DoubleJump",
+      "title": "Doble salto",
+      "description": "Dos alas en arco y lluvia de estrellas",
+      "category": "movement",
+      "recipe": "double",
+      "duration": 0.8,
+      "primary": "#FFF3D9",
+      "secondary": "#72CFF5",
+      "sfx": "double_jump",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "slash",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.3825,
+            0.45
+          ],
+          "size": [
+            [
+              0,
+              1.25
+            ],
+            [
+              0.12,
+              5
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            -25,
+            -25
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "slash",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.3825,
+            0.45
+          ],
+          "size": [
+            [
+              0,
+              1.25
+            ],
+            [
+              0.12,
+              5
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            205,
+            205
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "sparkle",
+          "count": 12,
+          "delay": 0,
+          "life": [
+            0.5525,
+            0.65
+          ],
+          "size": [
+            [
+              0,
+              0.1
+            ],
+            [
+              0.12,
+              0.4
+            ],
+            [
+              1,
+              0.16000000000000003
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            4.2,
+            7
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 17,
+      "id": "LandingDust",
+      "title": "Aterrizaje",
+      "description": "Nube baja de bolitas crema y aro de polvo",
+      "category": "movement",
+      "recipe": "dust",
+      "duration": 0.8,
+      "primary": "#E6D5B7",
+      "secondary": "#F9F2DD",
+      "sfx": "land_soft",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "smoke",
+          "count": 10,
+          "delay": 0,
+          "life": [
+            0.595,
+            0.7
+          ],
+          "size": [
+            [
+              0,
+              0.25
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.4
+            ],
+            [
+              0.25,
+              0.35
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3,
+            5
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            -2,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.03,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 18,
+      "id": "ShieldActivate",
+      "title": "Escudo activo",
+      "description": "Sello luminoso de activación y destellos; no una cúpula sólida.",
+      "category": "ability",
+      "recipe": "shield",
+      "duration": 1.2,
+      "primary": "#5CE9DD",
+      "secondary": "#DBFFFE",
+      "sfx": "shield_on",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "scan",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.7224999999999999,
+            0.85
+          ],
+          "size": [
+            [
+              0,
+              0.1
+            ],
+            [
+              0.2,
+              7
+            ],
+            [
+              1,
+              7.4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            35,
+            35
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.06,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 10,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.0875
+            ],
+            [
+              0.12,
+              0.35
+            ],
+            [
+              1,
+              0.13999999999999999
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            1.2,
+            2
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 19,
+      "id": "ShieldBreak",
+      "title": "Escudo roto",
+      "description": "Anillo que estalla en fragmentos cian",
+      "category": "ability",
+      "recipe": "shatter",
+      "duration": 1,
+      "primary": "#76E4EF",
+      "secondary": "#C7FFFF",
+      "sfx": "shield_break",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "diamonds",
+          "count": 24,
+          "delay": 0,
+          "life": [
+            0.6375,
+            0.75
+          ],
+          "size": [
+            [
+              0,
+              0.1625
+            ],
+            [
+              0.12,
+              0.65
+            ],
+            [
+              1,
+              0.26
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            8.4,
+            14
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            -10,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.102,
+            0.12
+          ],
+          "size": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 20,
+      "id": "HealBloom",
+      "title": "Curación",
+      "description": "Corazones ascendentes, destellos y pulso de curación.",
+      "category": "ability",
+      "recipe": "heal",
+      "duration": 1.4,
+      "primary": "#98EF83",
+      "secondary": "#FFF3D9",
+      "sfx": "heal_bloom",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "heart",
+          "count": 6,
+          "delay": 0,
+          "life": [
+            0.9774999999999999,
+            1.15
+          ],
+          "size": [
+            [
+              0,
+              0.225
+            ],
+            [
+              0.12,
+              0.9
+            ],
+            [
+              1,
+              0.36000000000000004
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            1.7999999999999998,
+            3
+          ],
+          "spread": 180,
+          "rotation": [
+            -15,
+            15
+          ],
+          "rotSpeed": [
+            -12,
+            12
+          ],
+          "acceleration": [
+            0,
+            6,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 15,
+          "delay": 0,
+          "life": [
+            1.02,
+            1.2
+          ],
+          "size": [
+            [
+              0,
+              0.1
+            ],
+            [
+              0.12,
+              0.4
+            ],
+            [
+              1,
+              0.16000000000000003
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 21,
+      "id": "EnergyPickup",
+      "title": "Energía recogida",
+      "description": "Relámpago dorado con chispa ascendente",
+      "category": "reward",
+      "recipe": "energy",
+      "duration": 0.9,
+      "primary": "#FFD447",
+      "secondary": "#FFF4AE",
+      "sfx": "energy_pickup",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "bolt",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.2975,
+            0.35
+          ],
+          "size": [
+            [
+              0,
+              0.75
+            ],
+            [
+              0.12,
+              3
+            ],
+            [
+              1,
+              1.2000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 12,
+          "delay": 0,
+          "life": [
+            0.595,
+            0.7
+          ],
+          "size": [
+            [
+              0,
+              0.0875
+            ],
+            [
+              0.12,
+              0.35
+            ],
+            [
+              1,
+              0.13999999999999999
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            4.8,
+            8
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.08,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 22,
+      "id": "CoinPickup",
+      "title": "Moneda recogida",
+      "description": "Discos dorados giratorios y brillo radial",
+      "category": "reward",
+      "recipe": "coin",
+      "duration": 0.9,
+      "primary": "#FFD447",
+      "secondary": "#FFF3D9",
+      "sfx": "coin_pickup",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "coin",
+          "count": 5,
+          "delay": 0,
+          "life": [
+            0.6375,
+            0.75
+          ],
+          "size": [
+            [
+              0,
+              0.225
+            ],
+            [
+              0.12,
+              0.9
+            ],
+            [
+              1,
+              0.36000000000000004
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3.5999999999999996,
+            6
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -150,
+            150
+          ],
+          "acceleration": [
+            0,
+            -12,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "bakedColor": true
+        },
+        {
+          "texture": "sparkle",
+          "count": 12,
+          "delay": 0,
+          "life": [
+            0.5525,
+            0.65
+          ],
+          "size": [
+            [
+              0,
+              0.0625
+            ],
+            [
+              0.12,
+              0.25
+            ],
+            [
+              1,
+              0.1
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            4.2,
+            7
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 23,
+      "id": "CrystalPickup",
+      "title": "Cristal recogido",
+      "description": "Diamantes coral y turquesa en órbita",
+      "category": "reward",
+      "recipe": "crystal",
+      "duration": 1.1,
+      "primary": "#5FE0ED",
+      "secondary": "#FF9BBD",
+      "sfx": "crystal_pickup",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "gem",
+          "count": 6,
+          "delay": 0,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.2
+            ],
+            [
+              0.12,
+              0.8
+            ],
+            [
+              1,
+              0.32000000000000006
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3,
+            5
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "bakedColor": true
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 10,
+          "delay": 0,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.0625
+            ],
+            [
+              0.12,
+              0.25
+            ],
+            [
+              1,
+              0.1
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3,
+            5
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 24,
+      "id": "FireBurst",
+      "title": "Fuego",
+      "description": "Llamarada de gotas naranja y brasas",
+      "category": "ability",
+      "recipe": "fire",
+      "duration": 1.25,
+      "primary": "#FF8755",
+      "secondary": "#FFE78C",
+      "sfx": "fire_burst",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "flame",
+          "count": 14,
+          "delay": 0,
+          "life": [
+            0.5525,
+            0.65
+          ],
+          "size": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.12,
+              2
+            ],
+            [
+              1,
+              0.8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            4.2,
+            7
+          ],
+          "spread": 40,
+          "rotation": [
+            -20,
+            20
+          ],
+          "rotSpeed": [
+            -12,
+            12
+          ],
+          "acceleration": [
+            0,
+            8,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.65
+        },
+        {
+          "texture": "sparkle",
+          "count": 13,
+          "delay": 0.05,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.05
+            ],
+            [
+              0.12,
+              0.2
+            ],
+            [
+              1,
+              0.08000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            5.3999999999999995,
+            9
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            8,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "smoke",
+          "count": 5,
+          "delay": 0.15,
+          "life": [
+            0.85,
+            1
+          ],
+          "size": [
+            [
+              0,
+              0.25
+            ],
+            [
+              1,
+              2.5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.4
+            ],
+            [
+              0.25,
+              0.35
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            1.7999999999999998,
+            3
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 25,
+      "id": "ElectricZap",
+      "title": "Electricidad",
+      "description": "Ramificaciones zigzag con núcleo blanco",
+      "category": "ability",
+      "recipe": "electric",
+      "duration": 0.6,
+      "primary": "#C5FFFF",
+      "secondary": "#50CFF1",
+      "sfx": "electric_zap",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "bolt",
+          "count": 3,
+          "delay": 0,
+          "life": [
+            0.14450000000000002,
+            0.17
+          ],
+          "size": [
+            [
+              0,
+              1.25
+            ],
+            [
+              0.12,
+              5
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            180
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.8
+        },
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.085,
+            0.1
+          ],
+          "size": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        },
+        {
+          "texture": "sparkle",
+          "count": 10,
+          "delay": 0.02,
+          "life": [
+            0.34,
+            0.4
+          ],
+          "size": [
+            [
+              0,
+              0.05
+            ],
+            [
+              0.12,
+              0.2
+            ],
+            [
+              1,
+              0.08000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            9.6,
+            16
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 26,
+      "id": "ShadowVanish",
+      "title": "Sombra: desaparecer",
+      "description": "Espiral oscura que colapsa hacia el centro",
+      "category": "ability",
+      "recipe": "vanish",
+      "duration": 1.1,
+      "primary": "#5C5B86",
+      "secondary": "#A1ACD7",
+      "sfx": "shadow_vanish",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "swirl",
+          "count": 2,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -160,
+            -160
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0
+        },
+        {
+          "texture": "smoke",
+          "count": 8,
+          "delay": 0,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.25
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.4
+            ],
+            [
+              0.25,
+              0.35
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0
+        },
+        {
+          "texture": "diamonds",
+          "count": 10,
+          "delay": 0.05,
+          "life": [
+            0.5525,
+            0.65
+          ],
+          "size": [
+            [
+              0,
+              0.0875
+            ],
+            [
+              0.12,
+              0.35
+            ],
+            [
+              1,
+              0.13999999999999999
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 27,
+      "id": "ShadowAppear",
+      "title": "Sombra: aparecer",
+      "description": "Silueta oscura emerge entre fragmentos",
+      "category": "ability",
+      "recipe": "appear",
+      "duration": 1.1,
+      "primary": "#8C8DC0",
+      "secondary": "#D8DEFF",
+      "sfx": "shadow_appear",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "smoke",
+          "count": 10,
+          "delay": 0,
+          "life": [
+            0.595,
+            0.7
+          ],
+          "size": [
+            [
+              0,
+              0.25
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.4
+            ],
+            [
+              0.25,
+              0.35
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3,
+            5
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0
+        },
+        {
+          "texture": "swirl",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.6375,
+            0.75
+          ],
+          "size": [
+            [
+              0,
+              1.5
+            ],
+            [
+              0.12,
+              6
+            ],
+            [
+              1,
+              2.4000000000000004
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            180,
+            180
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.07,
+          "life": [
+            0.6375,
+            0.75
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 28,
+      "id": "PortalOpen",
+      "title": "Portal: abrir",
+      "description": "Remolino plano de apertura, borde expansivo y chispas.",
+      "category": "ability",
+      "recipe": "portal",
+      "duration": 1.8,
+      "primary": "#5CDEED",
+      "secondary": "#BAA1FF",
+      "sfx": "portal_open",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "swirl",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            1.275,
+            1.5
+          ],
+          "size": [
+            [
+              0,
+              0
+            ],
+            [
+              0.2,
+              8
+            ],
+            [
+              0.85,
+              8
+            ],
+            [
+              1,
+              8.6
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            90,
+            90
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.1,
+          "life": [
+            1.275,
+            1.5
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "sparkle",
+          "count": 20,
+          "delay": 0.12,
+          "life": [
+            1.275,
+            1.5
+          ],
+          "size": [
+            [
+              0,
+              0.0875
+            ],
+            [
+              0.12,
+              0.35
+            ],
+            [
+              1,
+              0.13999999999999999
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            1.7999999999999998,
+            3
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 29,
+      "id": "PortalTravel",
+      "title": "Portal: viajar",
+      "description": "Túnel de aros sucesivos y motas",
+      "category": "ability",
+      "recipe": "travel",
+      "duration": 1.3,
+      "primary": "#A7DFFF",
+      "secondary": "#D8BDFF",
+      "sfx": "portal_travel",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.12,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            -2
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.24,
+          "life": [
+            0.85,
+            1
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            -4
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "speed",
+          "count": 10,
+          "delay": 0,
+          "life": [
+            0.51,
+            0.6
+          ],
+          "size": [
+            [
+              0,
+              0.25
+            ],
+            [
+              0.12,
+              1
+            ],
+            [
+              1,
+              0.4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            9.6,
+            16
+          ],
+          "spread": 20,
+          "rotation": [
+            90,
+            90
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 30,
+      "id": "BlindVisionPulse",
+      "title": "Visión del blind",
+      "description": "Sello de escaneo giratorio, onda amplia y puntos de luz.",
+      "category": "blind",
+      "recipe": "vision",
+      "duration": 1.35,
+      "primary": "#FFDE70",
+      "secondary": "#FFF3D9",
+      "sfx": "blind_vision",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "scan",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.935,
+            1.1
+          ],
+          "size": [
+            [
+              0,
+              3
+            ],
+            [
+              0.12,
+              12
+            ],
+            [
+              1,
+              4.800000000000001
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.15,
+          "life": [
+            0.935,
+            1.1
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              16
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 8,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.1
+            ],
+            [
+              0.12,
+              0.4
+            ],
+            [
+              1,
+              0.16000000000000003
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 31,
+      "id": "BlindRage",
+      "title": "Blind: furia",
+      "description": "Aura de picos coral y doble anillo",
+      "category": "blind",
+      "recipe": "rage",
+      "duration": 1.4,
+      "primary": "#FF6B6B",
+      "secondary": "#FFC05B",
+      "sfx": "blind_rage",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "flame",
+          "count": 12,
+          "delay": 0,
+          "life": [
+            0.85,
+            1
+          ],
+          "size": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.12,
+              2
+            ],
+            [
+              1,
+              0.8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 45,
+          "rotation": [
+            -15,
+            15
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            10,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0.08,
+          "life": [
+            0.17,
+            0.2
+          ],
+          "size": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7,
+          "color": "secondary"
+        },
+        {
+          "texture": "diamonds",
+          "count": 14,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.1
+            ],
+            [
+              0.12,
+              0.4
+            ],
+            [
+              1,
+              0.16000000000000003
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            5.3999999999999995,
+            9
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 32,
+      "id": "Elimination",
+      "title": "Eliminación",
+      "description": "Estrella coral que se desarma en bloques",
+      "category": "round",
+      "recipe": "eliminate",
+      "duration": 1.35,
+      "primary": "#FF7D91",
+      "secondary": "#FFF3D9",
+      "sfx": "elimination",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.187,
+            0.22
+          ],
+          "size": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        },
+        {
+          "texture": "diamonds",
+          "count": 24,
+          "delay": 0,
+          "life": [
+            0.935,
+            1.1
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              0.12,
+              0.6
+            ],
+            [
+              1,
+              0.24
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            7.199999999999999,
+            12
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            7,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "smoke",
+          "count": 6,
+          "delay": 0.08,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.25
+            ],
+            [
+              1,
+              2.5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.4
+            ],
+            [
+              0.25,
+              0.35
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 33,
+      "id": "SpawnArrival",
+      "title": "Aparición",
+      "description": "Columna de anillos y rombos ascendentes",
+      "category": "round",
+      "recipe": "spawn",
+      "duration": 1.4,
+      "primary": "#67E5CE",
+      "secondary": "#FFF3D9",
+      "sfx": "spawn_arrival",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.1,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            1,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.2,
+          "life": [
+            0.85,
+            1
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            2,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 18,
+          "delay": 0,
+          "life": [
+            1.02,
+            1.2
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              0.12,
+              0.6
+            ],
+            [
+              1,
+              0.24
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            7,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 34,
+      "id": "DeathmatchStart",
+      "title": "Inicio deathmatch",
+      "description": "Onda coral amplia con corona de advertencia",
+      "category": "round",
+      "recipe": "deathmatch",
+      "duration": 1.7,
+      "primary": "#FF6E66",
+      "secondary": "#FFD36B",
+      "sfx": "deathmatch_start",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            1.02,
+            1.2
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              18
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.15,
+          "life": [
+            1.105,
+            1.3
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              22
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        },
+        {
+          "texture": "scan",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.51,
+            0.6
+          ],
+          "size": [
+            [
+              0,
+              3
+            ],
+            [
+              0.12,
+              12
+            ],
+            [
+              1,
+              4.800000000000001
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -50,
+            -50
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "diamonds",
+          "count": 24,
+          "delay": 0.1,
+          "life": [
+            1.02,
+            1.2
+          ],
+          "size": [
+            [
+              0,
+              0.1875
+            ],
+            [
+              0.12,
+              0.75
+            ],
+            [
+              1,
+              0.30000000000000004
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            8.4,
+            14
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 35,
+      "id": "VictoryConfetti",
+      "title": "Victoria",
+      "description": "Confeti de cinco colores y estrella central",
+      "category": "round",
+      "recipe": "confetti",
+      "duration": 2.3,
+      "primary": "#FFD447",
+      "secondary": "#60DAEF",
+      "sfx": "victory_sting",
+      "target": "gameplay",
+      "layers": [
+        {
+          "texture": "badge",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              1.25
+            ],
+            [
+              0.12,
+              5
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "confetti",
+          "count": 30,
+          "delay": 0.05,
+          "life": [
+            1.615,
+            1.9
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              0.12,
+              0.6
+            ],
+            [
+              1,
+              0.24
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            7.199999999999999,
+            12
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -220,
+            220
+          ],
+          "acceleration": [
+            0,
+            -12,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "rainbow"
+        },
+        {
+          "texture": "sparkle",
+          "count": 16,
+          "delay": 0.1,
+          "life": [
+            1.36,
+            1.6
+          ],
+          "size": [
+            [
+              0,
+              0.1
+            ],
+            [
+              0.12,
+              0.4
+            ],
+            [
+              1,
+              0.16000000000000003
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            4.8,
+            8
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "secondary"
+        }
+      ],
+      "rate": 0,
+      "screenScale": null
+    },
+    {
+      "number": 36,
+      "id": "ButtonHover",
+      "title": "Botón: foco",
+      "description": "Aro de foco y tres destellos breves.",
+      "recipe": "hover",
+      "duration": 0.5,
+      "primary": "#64E3EE",
+      "sfx": "ui_hover",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.2975,
+            0.35
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              2.8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 3,
+          "delay": 0,
+          "life": [
+            0.2975,
+            0.35
+          ],
+          "size": [
+            [
+              0,
+              0.05
+            ],
+            [
+              0.12,
+              0.2
+            ],
+            [
+              1,
+              0.08000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            1.2,
+            2
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 37,
+      "id": "ButtonPress",
+      "title": "Botón: pulsar",
+      "description": "Onda puntual con pequeño rebote",
+      "recipe": "press",
+      "duration": 0.4,
+      "primary": "#FFD447",
+      "sfx": "ui_press",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.2125,
+            0.25
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.085,
+            0.1
+          ],
+          "size": [
+            [
+              0,
+              0.8
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        },
+        {
+          "texture": "diamonds",
+          "count": 4,
+          "delay": 0,
+          "life": [
+            0.2125,
+            0.25
+          ],
+          "size": [
+            [
+              0,
+              0.05
+            ],
+            [
+              0.12,
+              0.2
+            ],
+            [
+              1,
+              0.08000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3.5999999999999996,
+            6
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 38,
+      "id": "PanelOpen",
+      "title": "Panel: abrir",
+      "description": "Remolino, aro y destellos para acompañar la apertura de tu panel.",
+      "recipe": "open",
+      "duration": 0.65,
+      "primary": "#62DCE9",
+      "sfx": "ui_panel_open",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "sparkle",
+          "count": 10,
+          "delay": 0,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.0875
+            ],
+            [
+              0.12,
+              0.35
+            ],
+            [
+              1,
+              0.13999999999999999
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3,
+            5
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "swirl",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.3825,
+            0.45
+          ],
+          "size": [
+            [
+              0,
+              0.75
+            ],
+            [
+              0.12,
+              3
+            ],
+            [
+              1,
+              1.2000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            80,
+            80
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 39,
+      "id": "PanelClose",
+      "title": "Panel: cerrar",
+      "description": "Remolino que se contrae y motas de salida.",
+      "recipe": "close",
+      "duration": 0.4,
+      "primary": "#BAC8E2",
+      "sfx": "ui_panel_close",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "swirl",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.255,
+            0.3
+          ],
+          "size": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -110,
+            -110
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 5,
+          "delay": 0,
+          "life": [
+            0.255,
+            0.3
+          ],
+          "size": [
+            [
+              0,
+              0.05
+            ],
+            [
+              0.12,
+              0.2
+            ],
+            [
+              1,
+              0.08000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            1.7999999999999998,
+            3
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 40,
+      "id": "TabSwitch",
+      "title": "Cambio de pestaña",
+      "description": "Trazos de luz horizontales para el cambio de pestaña.",
+      "recipe": "tab",
+      "duration": 0.55,
+      "primary": "#8CE8E0",
+      "sfx": "ui_tab",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "speed",
+          "count": 7,
+          "delay": 0,
+          "life": [
+            0.255,
+            0.3
+          ],
+          "size": [
+            [
+              0,
+              0.45
+            ],
+            [
+              0.12,
+              1.8
+            ],
+            [
+              1,
+              0.7200000000000001
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            8.4,
+            14
+          ],
+          "spread": 6,
+          "rotation": [
+            90,
+            90
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 41,
+      "id": "PurchaseSuccess",
+      "title": "Compra: éxito",
+      "description": "Insignia estrellada, aro y chispas de confirmación.",
+      "recipe": "success",
+      "duration": 1.15,
+      "primary": "#A4E88A",
+      "sfx": "ui_purchase",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "badge",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.2975,
+            0.35
+          ],
+          "size": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.12,
+              2
+            ],
+            [
+              1,
+              0.8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 12,
+          "delay": 0,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.0875
+            ],
+            [
+              0.12,
+              0.35
+            ],
+            [
+              1,
+              0.13999999999999999
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            4.2,
+            7
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.51,
+            0.6
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 42,
+      "id": "PurchaseDenied",
+      "title": "Compra: denegada",
+      "description": "Dos trazos cruzados coral con aro de advertencia.",
+      "recipe": "denied",
+      "duration": 0.65,
+      "primary": "#FF7A78",
+      "sfx": "ui_denied",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "blade",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.187,
+            0.22
+          ],
+          "size": [
+            [
+              0,
+              0.75
+            ],
+            [
+              0.12,
+              3
+            ],
+            [
+              1,
+              1.2000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            45,
+            45
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "blade",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.187,
+            0.22
+          ],
+          "size": [
+            [
+              0,
+              0.75
+            ],
+            [
+              0.12,
+              3
+            ],
+            [
+              1,
+              1.2000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            -45,
+            -45
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.34,
+            0.4
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 43,
+      "id": "RewardReveal",
+      "title": "Recompensa",
+      "description": "Rayos alrededor de la carta y confeti",
+      "recipe": "reward",
+      "duration": 1.5,
+      "primary": "#FFD447",
+      "sfx": "ui_reward",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.2125,
+            0.25
+          ],
+          "size": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        },
+        {
+          "texture": "confetti",
+          "count": 20,
+          "delay": 0,
+          "life": [
+            1.02,
+            1.2
+          ],
+          "size": [
+            [
+              0,
+              0.125
+            ],
+            [
+              0.12,
+              0.5
+            ],
+            [
+              1,
+              0.2
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            5.3999999999999995,
+            9
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            -9,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "color": "rainbow"
+        },
+        {
+          "texture": "sparkle",
+          "count": 14,
+          "delay": 0.08,
+          "life": [
+            0.85,
+            1
+          ],
+          "size": [
+            [
+              0,
+              0.1
+            ],
+            [
+              0.12,
+              0.4
+            ],
+            [
+              1,
+              0.16000000000000003
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3.5999999999999996,
+            6
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 44,
+      "id": "CoinGain",
+      "title": "Suma de monedas",
+      "description": "Monedas y destellos; el importe lo dibuja tu UI.",
+      "recipe": "coin",
+      "duration": 1.1,
+      "primary": "#FFD447",
+      "sfx": "ui_coin",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "coin",
+          "count": 6,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.2
+            ],
+            [
+              0.12,
+              0.8
+            ],
+            [
+              1,
+              0.32000000000000006
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3,
+            5
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -120,
+            120
+          ],
+          "acceleration": [
+            0,
+            -10,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "bakedColor": true
+        },
+        {
+          "texture": "sparkle",
+          "count": 7,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.05
+            ],
+            [
+              0.12,
+              0.2
+            ],
+            [
+              1,
+              0.08000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 45,
+      "id": "GemGain",
+      "title": "Suma de gemas",
+      "description": "Diamantes ascendentes y estela cian",
+      "recipe": "gem",
+      "duration": 1.2,
+      "primary": "#64E3EE",
+      "sfx": "ui_gem",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "gem",
+          "count": 7,
+          "delay": 0,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.2
+            ],
+            [
+              0.12,
+              0.8
+            ],
+            [
+              1,
+              0.32000000000000006
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            7,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3,
+          "bakedColor": true
+        },
+        {
+          "texture": "sparkle",
+          "count": 10,
+          "delay": 0,
+          "life": [
+            0.68,
+            0.8
+          ],
+          "size": [
+            [
+              0,
+              0.075
+            ],
+            [
+              0.12,
+              0.3
+            ],
+            [
+              1,
+              0.12
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3,
+            5
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 46,
+      "id": "HealthWarning",
+      "title": "Vida baja",
+      "description": "Corazón y dos ondas locales; sin flash a pantalla completa.",
+      "recipe": "health",
+      "duration": 1.2,
+      "primary": "#FF7D83",
+      "sfx": "ui_health",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "heart",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.12,
+              2
+            ],
+            [
+              1,
+              0.8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.51,
+            0.6
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0.25,
+          "life": [
+            0.51,
+            0.6
+          ],
+          "size": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 47,
+      "id": "EnergyReady",
+      "title": "Energía lista",
+      "description": "Relámpago y trazos dorados de disponibilidad.",
+      "recipe": "energy",
+      "duration": 1,
+      "primary": "#FFD447",
+      "sfx": "ui_energy",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "bolt",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.75
+            ],
+            [
+              0.12,
+              3
+            ],
+            [
+              1,
+              1.2000000000000002
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "speed",
+          "count": 7,
+          "delay": 0,
+          "life": [
+            0.425,
+            0.5
+          ],
+          "size": [
+            [
+              0,
+              0.25
+            ],
+            [
+              0.12,
+              1
+            ],
+            [
+              1,
+              0.4
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            6,
+            10
+          ],
+          "spread": 25,
+          "rotation": [
+            90,
+            90
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 8,
+          "delay": 0,
+          "life": [
+            0.595,
+            0.7
+          ],
+          "size": [
+            [
+              0,
+              0.0625
+            ],
+            [
+              0.12,
+              0.25
+            ],
+            [
+              1,
+              0.1
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 48,
+      "id": "CountdownTick",
+      "title": "Cuenta atrás",
+      "description": "Aro que se contrae y destello; el número lo dibuja tu UI.",
+      "recipe": "countdown",
+      "duration": 0.8,
+      "primary": "#8AEAF2",
+      "sfx": "ui_countdown",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "ring",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.5525,
+            0.65
+          ],
+          "size": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0.1
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "star",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.17,
+            0.2
+          ],
+          "size": [
+            [
+              0,
+              1.5
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.7
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 49,
+      "id": "RoundBanner",
+      "title": "Estado de ronda",
+      "description": "Barrido de luz y destellos para acompañar tu banner existente.",
+      "recipe": "banner",
+      "duration": 1.7,
+      "primary": "#FFC667",
+      "sfx": "ui_round",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "speed",
+          "count": 10,
+          "delay": 0,
+          "life": [
+            0.595,
+            0.7
+          ],
+          "size": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.12,
+              2
+            ],
+            [
+              1,
+              0.8
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            4.8,
+            8
+          ],
+          "spread": 10,
+          "rotation": [
+            90,
+            90
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 8,
+          "delay": 0.1,
+          "life": [
+            0.935,
+            1.1
+          ],
+          "size": [
+            [
+              0,
+              0.0875
+            ],
+            [
+              0.12,
+              0.35
+            ],
+            [
+              1,
+              0.13999999999999999
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            2.4,
+            4
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    },
+    {
+      "number": 50,
+      "id": "AbilityReady",
+      "title": "Habilidad lista",
+      "description": "Aro de disponibilidad y estrella",
+      "recipe": "ready",
+      "duration": 1.3,
+      "primary": "#B9F195",
+      "sfx": "ui_ready",
+      "target": "ui",
+      "layers": [
+        {
+          "texture": "scan",
+          "count": 1,
+          "delay": 0,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              1
+            ],
+            [
+              0.12,
+              4
+            ],
+            [
+              1,
+              1.6
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            75,
+            75
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "badge",
+          "count": 1,
+          "delay": 0.1,
+          "life": [
+            0.5525,
+            0.65
+          ],
+          "size": [
+            [
+              0,
+              0.375
+            ],
+            [
+              0.12,
+              1.5
+            ],
+            [
+              1,
+              0.6000000000000001
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            0,
+            0
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            0
+          ],
+          "rotSpeed": [
+            0,
+            0
+          ],
+          "acceleration": [
+            0,
+            0,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        },
+        {
+          "texture": "sparkle",
+          "count": 10,
+          "delay": 0,
+          "life": [
+            0.765,
+            0.9
+          ],
+          "size": [
+            [
+              0,
+              0.075
+            ],
+            [
+              0.12,
+              0.3
+            ],
+            [
+              1,
+              0.12
+            ]
+          ],
+          "transparency": [
+            [
+              0,
+              0.12
+            ],
+            [
+              0.16,
+              0
+            ],
+            [
+              0.7,
+              0.3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "speed": [
+            3,
+            5
+          ],
+          "spread": 180,
+          "rotation": [
+            0,
+            360
+          ],
+          "rotSpeed": [
+            -45,
+            45
+          ],
+          "acceleration": [
+            0,
+            4,
+            0
+          ],
+          "drag": 1,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "light": 0.3
+        }
+      ],
+      "rate": 0,
+      "screenScale": 22
+    }
+  ]
+}

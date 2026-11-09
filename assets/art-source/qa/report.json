@@ -1,0 +1,156 @@
+[
+  {
+    "name": "RoleBlind.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.15234375
+  },
+  {
+    "name": "RoleSurvivor.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.1875
+  },
+  {
+    "name": "RoleKing.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.099609375
+  },
+  {
+    "name": "RoleChallenger.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.142578125
+  },
+  {
+    "name": "RoleTagIt.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.0703125
+  },
+  {
+    "name": "RoleTagRunner.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.1865234375
+  },
+  {
+    "name": "RoleJuggernaut.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.0703125
+  },
+  {
+    "name": "RoleInfected.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.12890625
+  },
+  {
+    "name": "RoleTeamRed.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.1337890625
+  },
+  {
+    "name": "RoleTeamBlue.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.1611328125
+  },
+  {
+    "name": "RoleFreeForAll.png",
+    "status": "ok",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "margin": 0.130859375
+  }
+]

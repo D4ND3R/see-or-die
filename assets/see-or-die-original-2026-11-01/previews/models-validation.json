@@ -1,0 +1,87 @@
+{
+  "files": 15,
+  "issues": [],
+  "records": [
+    {
+      "file": "models\\obj\\Hammer.obj",
+      "vertices": 384,
+      "triangles": 720,
+      "issues": []
+    },
+    {
+      "file": "models\\obj\\RPG.obj",
+      "vertices": 230,
+      "triangles": 428,
+      "issues": []
+    },
+    {
+      "file": "models\\obj\\Shotgun.obj",
+      "vertices": 416,
+      "triangles": 780,
+      "issues": []
+    },
+    {
+      "file": "models\\obj\\Staff.obj",
+      "vertices": 300,
+      "triangles": 556,
+      "issues": []
+    },
+    {
+      "file": "models\\obj\\Sword.obj",
+      "vertices": 300,
+      "triangles": 556,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\models\\Hammer.rbxmx",
+      "parts": 12,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\models\\RPG.rbxmx",
+      "parts": 8,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\models\\Shotgun.rbxmx",
+      "parts": 13,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\models\\Staff.rbxmx",
+      "parts": 11,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\models\\Sword.rbxmx",
+      "parts": 11,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\tools\\Baston.rbxmx",
+      "parts": 11,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\tools\\Espada.rbxmx",
+      "parts": 11,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\tools\\Martillo.rbxmx",
+      "parts": 12,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\tools\\RPG.rbxmx",
+      "parts": 8,
+      "issues": []
+    },
+    {
+      "file": "models\\roblox\\tools\\Shotgun.rbxmx",
+      "parts": 13,
+      "issues": []
+    }
+  ],
+  "scope": "Local format, geometry, references and physics flags; not an in-Studio gameplay test."
+}

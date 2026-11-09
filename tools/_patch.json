@@ -1,0 +1,45 @@
+[
+ {
+  "inst": "ServerScriptService.Server.Modules.TutorialService",
+  "pairs": [
+   [
+    "\t\t\t\taddBlindfold(dummy)\n",
+    ""
+   ],
+   [
+    "\t\thumanoid.HealthDisplayType = Enum.HumanoidHealthDisplayType.AlwaysOff\n",
+    "\t\thumanoid.HealthDisplayType = Enum.HumanoidHealthDisplayType.AlwaysOff\n\t\t-- Sin el nombre de Roblox encima: NameTagClient le pone la etiqueta del juego\n\t\thumanoid.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None\n"
+   ],
+   [
+    "\t\t\t\tblindDummy = dummy\n",
+    "\t\t\t\tblindDummy = dummy\n\t\t\t\tdummy:SetAttribute(\"TagName\", \"The Blind\")\n\t\t\t\tdummy:SetAttribute(\"TagLabel\", \"BLIND · CAN'T SEE, CAN HEAR\")\n\t\t\t\tdummy:SetAttribute(\"TagColor\", Color3.fromRGB(255, 90, 90))\n"
+   ],
+   [
+    "\t\t\t\ttrainingDummy = dummy\n",
+    "\t\t\t\ttrainingDummy = dummy\n\t\t\t\tdummy:SetAttribute(\"TagName\", \"Training Dummy\")\n\t\t\t\tdummy:SetAttribute(\"TagLabel\", \"HIT ME!\")\n\t\t\t\tdummy:SetAttribute(\"TagColor\", Color3.fromRGB(255, 200, 60))\n"
+   ]
+  ]
+ },
+ {
+  "inst": "StarterPlayer.StarterPlayerScripts.Client.NameTagClient",
+  "pairs": [
+   [
+    "for _, other in Players:GetPlayers() do\n\twatch(other)\nend",
+    "\n-- NPC (muñecos del tutorial, etiqueta AnimatedNPC): misma etiqueta que los jugadores.\n-- Atributos del modelo: TagName (nombre), TagLabel (texto de abajo), TagColor\nlocal CollectionService = game:GetService(\"CollectionService\")\nlocal function attachNpc(model: Instance)\n\tif not model:IsA(\"Model\") then\n\t\treturn\n\tend\n\tlocal source = template()\n\tlocal head = model:WaitForChild(\"Head\", 5)\n\tif not source or not head or not head:IsA(\"BasePart\") or not model.Parent then\n\t\treturn\n\tend\n\tlocal humanoid = model:FindFirstChildOfClass(\"Humanoid\")\n\tif humanoid then\n\t\thumanoid.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None\n\tend\n\tlocal gui = source:Clone()\n\tgui.Name = \"NpcTag\"\n\tgui.Adornee = head\n\tgui.MaxDistance = LOBBY_DISTANCE\n\tgui.AlwaysOnTop = false\n\tlocal tagName = model:GetAttribute(\"TagName\")\n\tlocal tagLabel = model:GetAttribute(\"TagLabel\")\n\tlocal tagColor = model:GetAttribute(\"TagColor\")\n\tlocal color = if typeof(tagColor) == \"Color3\" then tagColor else Color3.fromRGB(190, 190, 200)\n\tlocal name = text(gui, \"PlayerName\")\n\tif name then\n\t\tname.Text = if type(tagName) == \"string\" then tagName else model.Name\n\t\tname.TextColor3 = Color3.new(1, 1, 1)\n\tend\n\tlocal teamLabel = text(gui, \"TeamLabel\")\n\tif teamLabel then\n\t\tteamLabel.Text = if type(tagLabel) == \"string\" then tagLabel else \"NPC\"\n\t\tteamLabel.TextColor3 = color\n\tend\n\tlocal icon = gui:FindFirstChild(\"TeamIcon\", true)\n\tif icon and icon:IsA(\"ImageLabel\") then\n\t\tlocal iconKey = model:GetAttribute(\"TagIcon\")\n\t\ticon.Image = if type(iconKey) == \"string\" then AssetIds.Images[iconKey] or \"\" else \"\"\n\t\ticon.Visible = icon.Image ~= \"\"\n\tend\n\tfor _, hiddenName in { \"VipBadge\", \"Wins\" } do\n\t\tlocal item = gui:FindFirstChild(hiddenName, true)\n\t\tif item and item:IsA(\"GuiObject\") then\n\t\t\titem.Visible = false\n\t\tend\n\tend\n\tgui.Parent = model -- se va con el muñeco\nend\nCollectionService:GetInstanceAddedSignal(\"AnimatedNPC\"):Connect(attachNpc)\nfor _, model in CollectionService:GetTagged(\"AnimatedNPC\") do\n\ttask.spawn(attachNpc, model)\nend\n\nfor _, other in Players:GetPlayers() do\n\twatch(other)\nend"
+   ]
+  ]
+ },
+ {
+  "inst": "ReplicatedStorage.Settings.TutorialConfig",
+  "pairs": [
+   [
+    "Use W A S D to walk",
+    "Use WASD to walk"
+   ],
+   [
+    "Keyboard = \"W A S D\"",
+    "Keyboard = \"WASD\""
+   ]
+  ]
+ }
+]

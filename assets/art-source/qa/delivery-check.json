@@ -1,0 +1,1538 @@
+{
+  "expected": 153,
+  "present": 153,
+  "missing": [],
+  "issues": [],
+  "records": [
+    {
+      "name": "MenuBlind.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "MenuSurvivor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "WeaponSword.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "Logo.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "LogoSmall.png",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "RoleBlind.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.15234375,
+      "issues": []
+    },
+    {
+      "name": "RoleSurvivor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.1875,
+      "issues": []
+    },
+    {
+      "name": "RoleKing.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.099609375,
+      "issues": []
+    },
+    {
+      "name": "RoleChallenger.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.142578125,
+      "issues": []
+    },
+    {
+      "name": "RoleTagIt.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.0703125,
+      "issues": []
+    },
+    {
+      "name": "RoleTagRunner.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.1865234375,
+      "issues": []
+    },
+    {
+      "name": "RoleJuggernaut.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.0703125,
+      "issues": []
+    },
+    {
+      "name": "RoleInfected.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.12890625,
+      "issues": []
+    },
+    {
+      "name": "RoleTeamRed.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.1337890625,
+      "issues": []
+    },
+    {
+      "name": "RoleTeamBlue.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.1611328125,
+      "issues": []
+    },
+    {
+      "name": "RoleFreeForAll.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": 0.130859375,
+      "issues": []
+    },
+    {
+      "name": "AbilityDecoy.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.068359375,
+      "issues": []
+    },
+    {
+      "name": "AbilityLeap.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityStealth.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.0703125,
+      "issues": []
+    },
+    {
+      "name": "AbilityAdrenaline.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityHeal.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityGrapple.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityBlink.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "AbilityShield.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityParry.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityGhost.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.083984375,
+      "issues": []
+    },
+    {
+      "name": "AbilityLunge.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityMine.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityScream.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityStomp.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.078125,
+      "issues": []
+    },
+    {
+      "name": "AbilityReveal.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilitySelfDestruct.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityTerminator.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityJuggernautCharge.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "AbilityJuggernautSmash.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.068359375,
+      "issues": []
+    },
+    {
+      "name": "AbilityJuggernautRoar.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "ModeClassic.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "ModeBannerClassic.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "ModeInfection.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "ModeBannerInfection.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "ModeJuggernaut.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "ModeBannerJuggernaut.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "ModeFreeForAll.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "ModeBannerFreeForAll.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "ModeKing.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "ModeBannerKing.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "ModeTag.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "ModeBannerTag.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "ModeTeams.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "ModeBannerTeams.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "WeaponFists.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "WeaponStaff.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "WeaponHammer.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "WeaponShotgun.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.0703125,
+      "issues": []
+    },
+    {
+      "name": "WeaponBazooka.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinOriginal.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinWood.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinCoal.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinIce.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinBubblegum.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinNeon.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinLava.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SkinSausage.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinGalaxy.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinGold.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinDiamond.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinRainbow.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SkinVipGold.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteWave.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmotePoint.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteLaugh.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.064453125,
+      "issues": []
+    },
+    {
+      "name": "EmoteCheer.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteDance1.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteDance1B.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.064453125,
+      "issues": []
+    },
+    {
+      "name": "EmoteDance1C.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteDance2.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteDance2B.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteDance2C.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteDance3.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteDance3B.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteDance3C.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteFlex.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "EmoteSit.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.068359375,
+      "issues": []
+    },
+    {
+      "name": "EmoteSpin.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "TeamBlind.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.06640625,
+      "issues": []
+    },
+    {
+      "name": "TeamSurvivor.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "TeamRed.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "TeamBlue.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "TeamKing.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "TeamChallenger.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "TeamSolo.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "TeamLobby.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.06640625,
+      "issues": []
+    },
+    {
+      "name": "SpinSurvivor.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SpinSurvivorPremium.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SpinBlind.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SpinBlindPremium.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SpinSkin.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SpinSkinPremium.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "PassVip.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "PassThreeAbilities.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "PassEmoteSlots.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "PassEmotePack.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.072265625,
+      "issues": []
+    },
+    {
+      "name": "PassCoins2x.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "CoinPack1.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "CoinPack2.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "CoinPack3.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "CoinPack4.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "BoostSmall.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "BoostMedium.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.064453125,
+      "issues": []
+    },
+    {
+      "name": "BoostBig.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "DailyShop.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "PassBannerVip.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "PassBannerThreeAbilities.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "PassBannerEmoteSlots.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "PassBannerEmotePack.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "PassBannerCoins2x.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "SideMenu.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0859375,
+      "issues": []
+    },
+    {
+      "name": "SideShop.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SidePlaying.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SideResting.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.08984375,
+      "issues": []
+    },
+    {
+      "name": "SideSpectate.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.06640625,
+      "issues": []
+    },
+    {
+      "name": "SideLobby.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.06640625,
+      "issues": []
+    },
+    {
+      "name": "SideSettings.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SettingMusic.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.09375,
+      "issues": []
+    },
+    {
+      "name": "SettingSfx.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SettingSensitivity.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SettingFov.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SettingSprint.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SettingCameraFx.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SettingVfx.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "SettingUiFx.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "RarityCommon.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "margin": 0.109375,
+      "issues": []
+    },
+    {
+      "name": "RarityUncommon.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "margin": 0.0859375,
+      "issues": []
+    },
+    {
+      "name": "RarityRare.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "margin": 0.1015625,
+      "issues": []
+    },
+    {
+      "name": "RarityEpic.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "margin": 0.078125,
+      "issues": []
+    },
+    {
+      "name": "RarityLegendary.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "margin": 0.078125,
+      "issues": []
+    },
+    {
+      "name": "RibbonVictory.png",
+      "size": [
+        1024,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.1015625,
+      "issues": []
+    },
+    {
+      "name": "RibbonDefeat.png",
+      "size": [
+        1024,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.0625,
+      "issues": []
+    },
+    {
+      "name": "RibbonDraw.png",
+      "size": [
+        1024,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.08984375,
+      "issues": []
+    },
+    {
+      "name": "GameIcon.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "Thumbnail1.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "Thumbnail2.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "Thumbnail3.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "LoadingBackground.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "MatchLoadingBackground.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "MapOcean.png",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "MapDesert.png",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "Footprint.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.08984375,
+      "issues": []
+    },
+    {
+      "name": "EchoRing.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "margin": 0.060546875,
+      "issues": []
+    },
+    {
+      "name": "SoundWave.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": 0.12109375,
+      "issues": []
+    },
+    {
+      "name": "PanelStripes.png",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "FloorLobby.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    },
+    {
+      "name": "PodiumTexture.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "margin": null,
+      "issues": []
+    }
+  ]
+}

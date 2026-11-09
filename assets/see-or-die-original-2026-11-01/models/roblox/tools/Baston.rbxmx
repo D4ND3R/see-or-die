@@ -1,0 +1,432 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <Item class="Tool" referent="RBX_Baston">
+    <Properties>
+      <string name="Name">Baston</string>
+      <bool name="RequiresHandle">true</bool>
+      <bool name="CanBeDropped">false</bool>
+    </Properties>
+    <Item class="Part" referent="RBX_Baston_0">
+      <Properties>
+        <string name="Name">Handle</string>
+        <Vector3 name="size">
+          <X>0.26</X>
+          <Y>1.2</Y>
+          <Z>0.26</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4280342978</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX_Baston_1">
+      <Properties>
+        <string name="Name">Shaft</string>
+        <Vector3 name="size">
+          <X>0.22</X>
+          <Y>5.2</Y>
+          <Z>0.22</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.5</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w1">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_1</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Baston_2">
+      <Properties>
+        <string name="Name">LowerCap</string>
+        <Vector3 name="size">
+          <X>0.36</X>
+          <Y>0.25</Y>
+          <Z>0.36</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>-2.2</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w2">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_2</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Baston_3">
+      <Properties>
+        <string name="Name">UpperCap</string>
+        <Vector3 name="size">
+          <X>0.46</X>
+          <Y>0.3</Y>
+          <Z>0.46</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>3.12</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w3">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_3</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="WedgePart" referent="RBX_Baston_4">
+      <Properties>
+        <string name="Name">CrystalLeft</string>
+        <Vector3 name="size">
+          <X>0.38</X>
+          <Y>0.68</Y>
+          <Z>0.32</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-0.16</X>
+          <Y>3.6</Y>
+          <Z>0</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>-1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294926952</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w4">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_4</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="WedgePart" referent="RBX_Baston_5">
+      <Properties>
+        <string name="Name">CrystalRight</string>
+        <Vector3 name="size">
+          <X>0.38</X>
+          <Y>0.68</Y>
+          <Z>0.32</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.16</X>
+          <Y>3.6</Y>
+          <Z>0</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>-1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w5">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_5</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Baston_6">
+      <Properties>
+        <string name="Name">GripRing</string>
+        <Vector3 name="size">
+          <X>0.3</X>
+          <Y>0.08</Y>
+          <Z>0.3</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>-0.52</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w6">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_6</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Baston_7">
+      <Properties>
+        <string name="Name">GripRing</string>
+        <Vector3 name="size">
+          <X>0.3</X>
+          <Y>0.08</Y>
+          <Z>0.3</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>-0.26</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w7">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_7</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Baston_8">
+      <Properties>
+        <string name="Name">GripRing</string>
+        <Vector3 name="size">
+          <X>0.3</X>
+          <Y>0.08</Y>
+          <Z>0.3</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w8">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_8</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Baston_9">
+      <Properties>
+        <string name="Name">GripRing</string>
+        <Vector3 name="size">
+          <X>0.3</X>
+          <Y>0.08</Y>
+          <Z>0.3</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.26</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w9">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_9</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Baston_10">
+      <Properties>
+        <string name="Name">GripRing</string>
+        <Vector3 name="size">
+          <X>0.3</X>
+          <Y>0.08</Y>
+          <Z>0.3</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.52</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Baston_w10">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Baston_0</Ref>
+          <Ref name="Part1">RBX_Baston_10</Ref>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>

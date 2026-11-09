@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Footprint.png",
+    "group": "L",
+    "width": 256,
+    "height": 256,
+    "transparent": true,
+    "prompt": "Use case: stylized-concept. Create one polished 2D game asset for original Roblox R6 game SEE OR DIE. Style: charming cartoon, broad rounded block forms, very thick dark colored outline (never pure black), clean 2-3 tone cel shading, small candy-white shine at upper left, no fine details. Crisp silhouette legible at 48px. Palette navy #2C3268 and #1B1F44, cream #FFF6E1, green #8CF578/#1EB04A/#10622C, blue #78AFFF/#465CF0/#242C96, sky #82E6FF/#1EA0EB/#0E5A96, coral #FF786E/#E22832/#82121E, purple #CD96FF/#8246EB/#461E96, gold #FFEC78/#F0AA1E/#965F0A. Original designs, no copied assets, no watermarks, no third-party logos. Absolutely no text, numerals, labels or lettering unless specifically requested. Exactly one asset, not a grid or sheet. For transparent images, real alpha background, including all empty spaces; all artwork including shadow kept within 6% inner safe margin. For opaque backgrounds extend art edge to edge. One WHITE simplified sneaker sole footprint seen straight from ABOVE, one broad heel shape and one broad toe shape, three thick transparent tread grooves. Pure white artwork only, no colored contour. Used as tintable VFX, simple bold silhouette. Required canvas ratio 256:256; delivery 256x256. Genuine transparent alpha, no background or ground. All outlines/effects within the 6% inner margin."
+  },
+  {
+    "name": "EchoRing.png",
+    "group": "L",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "prompt": "Use case: stylized-concept. Create one polished 2D game asset for original Roblox R6 game SEE OR DIE. Style: charming cartoon, broad rounded block forms, very thick dark colored outline (never pure black), clean 2-3 tone cel shading, small candy-white shine at upper left, no fine details. Crisp silhouette legible at 48px. Palette navy #2C3268 and #1B1F44, cream #FFF6E1, green #8CF578/#1EB04A/#10622C, blue #78AFFF/#465CF0/#242C96, sky #82E6FF/#1EA0EB/#0E5A96, coral #FF786E/#E22832/#82121E, purple #CD96FF/#8246EB/#461E96, gold #FFEC78/#F0AA1E/#965F0A. Original designs, no copied assets, no watermarks, no third-party logos. Absolutely no text, numerals, labels or lettering unless specifically requested. Exactly one asset, not a grid or sheet. For transparent images, real alpha background, including all empty spaces; all artwork including shadow kept within 6% inner safe margin. For opaque backgrounds extend art edge to edge. One centered pure WHITE circular sound-wave ring, thin sharply defined inner edge and softly fading outward white glow. Ring interior completely transparent; ring outside transparent. No perspective ellipse, no color, no text. Tintable VFX texture. Required canvas ratio 512:512; delivery 512x512. Genuine transparent alpha, no background or ground. All outlines/effects within the 6% inner margin."
+  },
+  {
+    "name": "SoundWave.png",
+    "group": "L",
+    "width": 256,
+    "height": 256,
+    "transparent": true,
+    "prompt": "Use case: stylized-concept. Create one polished 2D game asset for original Roblox R6 game SEE OR DIE. Style: charming cartoon, broad rounded block forms, very thick dark colored outline (never pure black), clean 2-3 tone cel shading, small candy-white shine at upper left, no fine details. Crisp silhouette legible at 48px. Palette navy #2C3268 and #1B1F44, cream #FFF6E1, green #8CF578/#1EB04A/#10622C, blue #78AFFF/#465CF0/#242C96, sky #82E6FF/#1EA0EB/#0E5A96, coral #FF786E/#E22832/#82121E, purple #CD96FF/#8246EB/#461E96, gold #FFEC78/#F0AA1E/#965F0A. Original designs, no copied assets, no watermarks, no third-party logos. Absolutely no text, numerals, labels or lettering unless specifically requested. Exactly one asset, not a grid or sheet. For transparent images, real alpha background, including all empty spaces; all artwork including shadow kept within 6% inner safe margin. For opaque backgrounds extend art edge to edge. Exactly THREE bold pure WHITE curved sound-wave arcs radiating to the right, isolated on transparency, no colored outline, no speaker. Tintable VFX texture. Required canvas ratio 256:256; delivery 256x256. Genuine transparent alpha, no background or ground. All outlines/effects within the 6% inner margin."
+  },
+  {
+    "name": "PanelStripes.png",
+    "group": "L",
+    "width": 256,
+    "height": 256,
+    "transparent": true,
+    "prompt": "Use case: stylized-concept. Create one polished 2D game asset for original Roblox R6 game SEE OR DIE. Style: charming cartoon, broad rounded block forms, very thick dark colored outline (never pure black), clean 2-3 tone cel shading, small candy-white shine at upper left, no fine details. Crisp silhouette legible at 48px. Palette navy #2C3268 and #1B1F44, cream #FFF6E1, green #8CF578/#1EB04A/#10622C, blue #78AFFF/#465CF0/#242C96, sky #82E6FF/#1EA0EB/#0E5A96, coral #FF786E/#E22832/#82121E, purple #CD96FF/#8246EB/#461E96, gold #FFEC78/#F0AA1E/#965F0A. Original designs, no copied assets, no watermarks, no third-party logos. Absolutely no text, numerals, labels or lettering unless specifically requested. Exactly one asset, not a grid or sheet. For transparent images, real alpha background, including all empty spaces; all artwork including shadow kept within 6% inner safe margin. For opaque backgrounds extend art edge to edge. A perfectly SEAMLESS TILEABLE pattern of parallel pure WHITE diagonal stripes at 45 degrees. Equal stripe width and transparent gap width. Stripes continue precisely across opposite edges. Technical tileable texture EXEMPT from 6% margin; fill full canvas, true transparent gaps, no shading, no frame. Required canvas ratio 256:256; delivery 256x256. Genuine transparent alpha, no background or ground. All outlines/effects within the 6% inner margin."
+  },
+  {
+    "name": "FloorLobby.png",
+    "group": "L",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "prompt": "Use case: stylized-concept. Create one polished 2D game asset for original Roblox R6 game SEE OR DIE. Style: charming cartoon, broad rounded block forms, very thick dark colored outline (never pure black), clean 2-3 tone cel shading, small candy-white shine at upper left, no fine details. Crisp silhouette legible at 48px. Palette navy #2C3268 and #1B1F44, cream #FFF6E1, green #8CF578/#1EB04A/#10622C, blue #78AFFF/#465CF0/#242C96, sky #82E6FF/#1EA0EB/#0E5A96, coral #FF786E/#E22832/#82121E, purple #CD96FF/#8246EB/#461E96, gold #FFEC78/#F0AA1E/#965F0A. Original designs, no copied assets, no watermarks, no third-party logos. Absolutely no text, numerals, labels or lettering unless specifically requested. Exactly one asset, not a grid or sheet. For transparent images, real alpha background, including all empty spaces; all artwork including shadow kept within 6% inner safe margin. For opaque backgrounds extend art edge to edge. Perfectly SEAMLESS TILEABLE cartoon Roblox lobby floor texture viewed straight from above, broad navy and slate-blue square floor tiles with subtly rounded joins, quiet low-contrast palette #2C3268 #1B1F44 #7884AF. Even lighting, no directional shadows, no perspective, no props, no text. Pattern connects at opposite edges. Required canvas ratio 1024:1024; delivery 1024x1024. Fully opaque edge-to-edge background."
+  },
+  {
+    "name": "PodiumTexture.png",
+    "group": "L",
+    "width": 1024,
+    "height": 1024,
+    "transparent": false,
+    "prompt": "Use case: stylized-concept. Create one polished 2D game asset for original Roblox R6 game SEE OR DIE. Style: charming cartoon, broad rounded block forms, very thick dark colored outline (never pure black), clean 2-3 tone cel shading, small candy-white shine at upper left, no fine details. Crisp silhouette legible at 48px. Palette navy #2C3268 and #1B1F44, cream #FFF6E1, green #8CF578/#1EB04A/#10622C, blue #78AFFF/#465CF0/#242C96, sky #82E6FF/#1EA0EB/#0E5A96, coral #FF786E/#E22832/#82121E, purple #CD96FF/#8246EB/#461E96, gold #FFEC78/#F0AA1E/#965F0A. Original designs, no copied assets, no watermarks, no third-party logos. Absolutely no text, numerals, labels or lettering unless specifically requested. Exactly one asset, not a grid or sheet. For transparent images, real alpha background, including all empty spaces; all artwork including shadow kept within 6% inner safe margin. For opaque backgrounds extend art edge to edge. Perfectly SEAMLESS TILEABLE cartoon golden wooden plank podium floor texture viewed straight from above, broad parallel honey-gold planks, few simple stylized brown grain curves, no nails or text. Even lighting, no perspective, no props, opposite edges match exactly. Required canvas ratio 1024:1024; delivery 1024x1024. Fully opaque edge-to-edge background."
+  }
+]

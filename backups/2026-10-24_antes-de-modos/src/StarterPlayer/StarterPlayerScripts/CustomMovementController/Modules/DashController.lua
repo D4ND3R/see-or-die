@@ -1,0 +1,227 @@
+--[[
+	DashController
+	Tipo: ModuleScript
+	Ruta: StarterPlayer > StarterPlayerScripts > CustomMovementController > Modules > DashController
+
+	Impulsos del personaje local en cualquier dirección (MovementConfig.Dash). Lo usan las
+	habilidades del inventario (AbilitiesClient): Dash, Supersalto y Embestida.
+
+	  · Dirección: la de la entrada de movimiento (Humanoid.MoveDirection, relativa a la
+	    cámara). Sin entrada, hacia delante (la cámara con Shift Lock, el personaje sin él).
+	  · Física: un LinearVelocity en modo plano (solo X/Z, la gravedad sigue actuando) con
+	    fuerza limitada a masa * ForceFactor, así que no lanza a otros jugadores.
+	  · Animación: clip de dash de la dirección (AnimationController.PlayLocalDash).
+
+	Aquí NO hay cooldown, tecla, red ni sonido: de eso se encarga el sistema de
+	habilidades, que valida con el servidor y reproduce los efectos.
+]]
+
+local Modules = script.Parent
+local Util = require(Modules:WaitForChild("Util"))
+
+local DashController = {}
+-- (direction: Vector3, directionName: string, options: DashOptions?)
+DashController.Dashed = Util.Signal.new()
+
+export type DashOptions = {
+	Speed: number?, -- studs/s al empezar (por defecto MovementConfig.Dash.Speed)
+	Duration: number?,
+	EndSpeedFraction: number?,
+	ForwardOnly: boolean?, -- ignora la entrada de movimiento: siempre hacia donde mira
+	Vertical: number?, -- velocidad vertical inicial (saltos)
+	Animation: boolean?, -- false = sin clip de dash
+	FieldOfViewKick: number?,
+}
+
+local BLOCKED_STATES = {
+	[Enum.HumanoidStateType.Dead] = true,
+	[Enum.HumanoidStateType.Seated] = true,
+	[Enum.HumanoidStateType.Climbing] = true,
+	[Enum.HumanoidStateType.Swimming] = true,
+	[Enum.HumanoidStateType.Physics] = true,
+	[Enum.HumanoidStateType.Ragdoll] = true,
+	[Enum.HumanoidStateType.FallingDown] = true,
+	[Enum.HumanoidStateType.PlatformStanding] = true,
+	[Enum.HumanoidStateType.GettingUp] = true,
+}
+local AIR_STATES = {
+	[Enum.HumanoidStateType.Freefall] = true,
+	[Enum.HumanoidStateType.Jumping] = true,
+}
+
+local config
+local shiftLock
+local animation
+local context = nil
+local active = nil -- { Constraint, Attachment, Direction, Elapsed, Speed, Duration, EndSpeedFraction }
+
+local function flat(vector: Vector3): Vector3?
+	local horizontal = Vector3.new(vector.X, 0, vector.Z)
+	if horizontal.Magnitude < 1e-3 then
+		return nil
+	end
+	return horizontal.Unit
+end
+
+-- "Forward" | "Back" | "Left" | "Right" relativo a hacia dónde mira el personaje
+local function classify(rootCFrame: CFrame, direction: Vector3): string
+	local localDirection = rootCFrame:VectorToObjectSpace(direction)
+	local angle = math.deg(math.atan2(localDirection.X, -localDirection.Z))
+	if math.abs(angle) <= 45 then
+		return "Forward"
+	elseif math.abs(angle) >= 135 then
+		return "Back"
+	elseif angle > 0 then
+		return "Right"
+	end
+	return "Left"
+end
+
+local function endDash()
+	local dash = active
+	if not dash then
+		return
+	end
+	active = nil
+	if dash.Constraint then
+		dash.Constraint:Destroy()
+	end
+	if dash.Attachment then
+		dash.Attachment:Destroy()
+	end
+end
+
+function DashController.Init(movementConfig, shiftLockController, animationController)
+	config = movementConfig
+	shiftLock = shiftLockController
+	animation = animationController
+end
+
+function DashController.BindCharacter(characterContext)
+	DashController.UnbindCharacter()
+	context = characterContext
+end
+
+function DashController.UnbindCharacter()
+	endDash()
+	context = nil
+end
+
+function DashController.IsDashing(): boolean
+	return active ~= nil
+end
+
+-- true si el personaje puede hacer un impulso ahora mismo (vivo, de pie o en el aire...).
+function DashController.CanDash(): boolean
+	local dash = config and config.Dash
+	if not dash or not dash.Enabled or not context or active then
+		return false
+	end
+	local humanoid: Humanoid = context.Humanoid
+	local root: BasePart = context.Root
+	if not humanoid.Parent or not root.Parent or humanoid.Health <= 0 or humanoid.PlatformStand then
+		return false
+	end
+	local state = humanoid:GetState()
+	if BLOCKED_STATES[state] or humanoid.Sit or root.Anchored then
+		return false
+	end
+	if not dash.AllowInAir and AIR_STATES[state] then
+		return false
+	end
+	return true
+end
+
+-- Hace el impulso. Devuelve (true, nombreDeDirección) o false si no se pudo.
+function DashController.TryDash(options: DashOptions?): (boolean, string?)
+	if not DashController.CanDash() then
+		return false, nil
+	end
+	local dash = config.Dash
+	local settings: DashOptions = options or {}
+	local humanoid: Humanoid = context.Humanoid
+	local root: BasePart = context.Root
+
+	-- Dirección: entrada de movimiento o, sin ella, hacia delante
+	local shiftLocked = shiftLock.IsEffective()
+	local camera = workspace.CurrentCamera
+	local direction = if settings.ForwardOnly then nil else flat(humanoid.MoveDirection)
+	if not direction then
+		if shiftLocked and camera then
+			direction = flat(camera.CFrame.LookVector)
+		end
+		direction = direction or flat(root.CFrame.LookVector) or Vector3.new(0, 0, -1)
+	end
+	local dashDirection: Vector3 = direction :: Vector3
+
+	local directionName
+	if not shiftLocked and dash.FaceDirectionWithoutShiftLock then
+		-- Sin Shift Lock el personaje se gira hacia el dash
+		root.CFrame = CFrame.lookAt(root.Position, root.Position + dashDirection)
+		directionName = "Forward"
+	else
+		directionName = classify(root.CFrame, dashDirection)
+	end
+
+	local speed = settings.Speed or dash.Speed
+	local attachment = Instance.new("Attachment")
+	attachment.Name = "CustomDashAttachment"
+	attachment.Parent = root
+	local constraint = Instance.new("LinearVelocity")
+	constraint.Name = "CustomDashVelocity"
+	constraint.Attachment0 = attachment
+	constraint.RelativeTo = Enum.ActuatorRelativeTo.World
+	constraint.VelocityConstraintMode = Enum.VelocityConstraintMode.Plane
+	constraint.PrimaryTangentAxis = Vector3.xAxis
+	constraint.SecondaryTangentAxis = Vector3.zAxis
+	constraint.ForceLimitMode = Enum.ForceLimitMode.Magnitude
+	constraint.MaxForce = root.AssemblyMass * (dash.ForceFactor or 1500)
+	constraint.PlaneVelocity = Vector2.new(dashDirection.X, dashDirection.Z) * speed
+	constraint.Parent = root
+
+	if settings.Vertical then
+		humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+		local velocity = root.AssemblyLinearVelocity
+		root.AssemblyLinearVelocity = Vector3.new(velocity.X, settings.Vertical, velocity.Z)
+	end
+
+	active = {
+		Constraint = constraint,
+		Attachment = attachment,
+		Direction = dashDirection,
+		Elapsed = 0,
+		Speed = speed,
+		Duration = settings.Duration or dash.Duration,
+		EndSpeedFraction = settings.EndSpeedFraction or dash.EndSpeedFraction,
+	}
+
+	if settings.Animation ~= false then
+		animation.PlayLocalDash(directionName)
+	end
+	DashController.Dashed:Fire(dashDirection, directionName, options)
+	return true, directionName
+end
+
+-- PreSimulation: curva de velocidad (empieza en Speed y termina en Speed * EndSpeedFraction).
+function DashController.Update(dt: number)
+	local dash = active
+	if not dash then
+		return
+	end
+	local root = context and context.Root
+	local humanoid = context and context.Humanoid
+	if not root or not root.Parent or not humanoid or humanoid.Health <= 0 or not dash.Constraint.Parent then
+		endDash()
+		return
+	end
+	dash.Elapsed += dt
+	local progress = dash.Elapsed / math.max(dash.Duration, 0.01)
+	if progress >= 1 or BLOCKED_STATES[humanoid:GetState()] then
+		endDash()
+		return
+	end
+	local speed = dash.Speed * Util.Lerp(1, dash.EndSpeedFraction, progress * progress)
+	dash.Constraint.PlaneVelocity = Vector2.new(dash.Direction.X, dash.Direction.Z) * speed
+end
+
+return DashController

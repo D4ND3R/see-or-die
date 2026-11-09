@@ -1,0 +1,516 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <Item class="Tool" referent="RBX_Shotgun">
+    <Properties>
+      <string name="Name">Shotgun</string>
+      <bool name="RequiresHandle">true</bool>
+      <bool name="CanBeDropped">false</bool>
+    </Properties>
+    <Item class="Part" referent="RBX_Shotgun_0">
+      <Properties>
+        <string name="Name">Handle</string>
+        <Vector3 name="size">
+          <X>0.35</X>
+          <Y>1.05</Y>
+          <Z>0.5</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>0.9659258262890683</R11>
+          <R12>-0.25881904510252074</R12>
+          <R20>0.0</R20>
+          <R21>0.25881904510252074</R21>
+          <R22>0.9659258262890683</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_1">
+      <Properties>
+        <string name="Name">Receiver</string>
+        <Vector3 name="size">
+          <X>0.85</X>
+          <Y>0.68</Y>
+          <Z>1.25</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.65</Y>
+          <Z>-0.15</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4280342978</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w1">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_1</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_2">
+      <Properties>
+        <string name="Name">Stock</string>
+        <Vector3 name="size">
+          <X>0.72</X>
+          <Y>0.62</Y>
+          <Z>1.25</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.58</Y>
+          <Z>0.99</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>0.984807753012208</R11>
+          <R12>-0.17364817766693033</R12>
+          <R20>0.0</R20>
+          <R21>0.17364817766693033</R21>
+          <R22>0.984807753012208</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294926952</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w2">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_2</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_3">
+      <Properties>
+        <string name="Name">Butt</string>
+        <Vector3 name="size">
+          <X>0.88</X>
+          <Y>0.85</Y>
+          <Z>0.22</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.48</Y>
+          <Z>1.63</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w3">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_3</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_4">
+      <Properties>
+        <string name="Name">LeftBarrel</string>
+        <token name="shape">2</token>
+        <Vector3 name="size">
+          <X>2.3</X>
+          <Y>0.36</Y>
+          <Z>0.36</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-0.24</X>
+          <Y>0.84</Y>
+          <Z>-1.75</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>-1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w4">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_4</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_5">
+      <Properties>
+        <string name="Name">RightBarrel</string>
+        <token name="shape">2</token>
+        <Vector3 name="size">
+          <X>2.3</X>
+          <Y>0.36</Y>
+          <Z>0.36</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.24</X>
+          <Y>0.84</Y>
+          <Z>-1.75</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>-1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w5">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_5</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_6">
+      <Properties>
+        <string name="Name">LeftMuzzleRing</string>
+        <token name="shape">2</token>
+        <Vector3 name="size">
+          <X>0.22</X>
+          <Y>0.47</Y>
+          <Z>0.47</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-0.24</X>
+          <Y>0.84</Y>
+          <Z>-2.83</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>-1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w6">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_6</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_7">
+      <Properties>
+        <string name="Name">RightMuzzleRing</string>
+        <token name="shape">2</token>
+        <Vector3 name="size">
+          <X>0.22</X>
+          <Y>0.47</Y>
+          <Z>0.47</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.24</X>
+          <Y>0.84</Y>
+          <Z>-2.83</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>-1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w7">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_7</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_8">
+      <Properties>
+        <string name="Name">LeftMuzzleOpening</string>
+        <token name="shape">2</token>
+        <Vector3 name="size">
+          <X>0.025</X>
+          <Y>0.31</Y>
+          <Z>0.31</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-0.24</X>
+          <Y>0.84</Y>
+          <Z>-2.955</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>-1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w8">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_8</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_9">
+      <Properties>
+        <string name="Name">RightMuzzleOpening</string>
+        <token name="shape">2</token>
+        <Vector3 name="size">
+          <X>0.025</X>
+          <Y>0.31</Y>
+          <Z>0.31</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.24</X>
+          <Y>0.84</Y>
+          <Z>-2.955</Z>
+          <R00>6.123233995736766e-17</R00>
+          <R01>0.0</R01>
+          <R02>1.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>-1.0</R20>
+          <R21>0.0</R21>
+          <R22>6.123233995736766e-17</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4279772229</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w9">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_9</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_10">
+      <Properties>
+        <string name="Name">Pump</string>
+        <Vector3 name="size">
+          <X>0.88</X>
+          <Y>0.5</Y>
+          <Z>0.65</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.4</Y>
+          <Z>-1.45</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294926952</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w10">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_10</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_11">
+      <Properties>
+        <string name="Name">Sight</string>
+        <Vector3 name="size">
+          <X>0.12</X>
+          <Y>0.18</Y>
+          <Z>0.2</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>1.08</Y>
+          <Z>-2.47</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w11">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_11</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Shotgun_12">
+      <Properties>
+        <string name="Name">TriggerGuard</string>
+        <Vector3 name="size">
+          <X>0.16</X>
+          <Y>0.34</Y>
+          <Z>0.44</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>0.04</Y>
+          <Z>-0.57</Z>
+          <R00>1.0</R00>
+          <R01>0.0</R01>
+          <R02>0.0</R02>
+          <R10>0.0</R10>
+          <R11>1.0</R11>
+          <R12>0.0</R12>
+          <R20>0.0</R20>
+          <R21>0.0</R21>
+          <R22>1.0</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">4294954054</Color3uint8>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_Shotgun_w12">
+        <Properties>
+          <string name="Name">VisualWeld</string>
+          <Ref name="Part0">RBX_Shotgun_0</Ref>
+          <Ref name="Part1">RBX_Shotgun_12</Ref>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</roblox>

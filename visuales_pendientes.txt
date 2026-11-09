@@ -1,0 +1,156 @@
+SEE OR DIE - LO VISUAL QUE FALTA
+==================================
+(2026-11-01) Lista de imágenes, iconos y modelos que el juego todavía no tiene, o que
+usan un sustituto provisional. Al lado de cada uno, qué es y dónde se ve.
+El nombre entre [corchetes] es la clave con la que se guarda en
+ReplicatedStorage > Shared > Modules > AssetIds (o el campo Icon de su config).
+
+Recomendado para iconos: PNG cuadrado con fondo transparente, 256x256 o 512x512,
+estilo cartoon con contorno oscuro grueso (como el resto de iconos del juego).
+
+
+DE QUÉ TRATA EL JUEGO
+---------------------
+See or Die es un juego de Roblox por rondas, de escondite y persecución, con estilo
+cartoon colorido (interfaz con colores vivos, letras gruesas tipo "Luckiest Guy" y
+contornos azul oscuro).
+
+  - En cada ronda un jugador es el CIEGO: no ve a los demás. Se guía por lo que oye
+    (pasos, silbidos, ruidos) y por un eco que le muestra el entorno por momentos.
+  - El resto son SUPERVIVIENTES: tienen que aguantar vivos hasta que acabe el tiempo.
+    Están obligados a silbar cada pocos segundos, lo que delata dónde están.
+  - El Ciego intenta eliminarlos con armas (espadas, martillos, escopeta, RPG...) y
+    habilidades. Los supervivientes también llevan armas y habilidades para escapar o
+    defenderse (supersalto, gancho, escudo, sigilo...).
+  - Hay varios modos (Clásico, Todos ciegos, Infección, Juggernaut, Rey, Pilla-pilla) y
+    4 mapas (Desierto, Islas flotantes, Océano y Bosque mágico) que se votan antes de
+    cada ronda.
+  - Entre rondas, en el lobby, ganas monedas jugando y las gastas en la tienda: giros de
+    habilidades, armas, skins de arma y emotes, una tienda diaria, pases (VIP, packs de
+    emotes...) y recompensas diarias.
+
+Por eso hace falta sobre todo: iconos claros y legibles en pequeño (habilidades, armas,
+modos), que se entiendan de un vistazo durante la partida, y arte "de tienda"
+llamativo para pases, giros y productos.
+
+
+1. ICONOS DE HABILIDADES (ahora salen con un "?")
+-------------------------------------------------
+Se ven en la barra de habilidades de la derecha durante la partida, en el inventario
+de habilidades y en la tienda (giros y diaria). Config: Settings > AbilitiesConfig.
+
+Supervivientes:
+  - Decoy (Señuelo)          Lanza un silbido falso donde apuntas para engañar al Ciego.
+  - Stealth (Sigilo)         6 s sin huellas ni ruido de pasos.
+  - Bandage / Heal (Venda)   Cura 35 de vida en 3 segundos.
+  - Grapple (Gancho)         Dispara un gancho y te arrastra hasta donde apuntas.
+  - Blink (Parpadeo)         Te teletransporta 24 studs hacia donde te mueves.
+  - Parry                    Bloquea el siguiente golpe del Ciego y lo aturde.
+  - Ghost (Fantasma)         6 s indetectable para el Ciego y un 20% más rápido.
+
+Ciego:
+  - Lunge (Embestida)        Gran salto/embestida hacia delante.
+  - Mine (Mina)              Pone una mina que explota cuando se acerca un enemigo.
+  - Scream (Grito)           Ralentiza a los enemigos cercanos.
+  - Stomp (Pisotón)          Golpe al suelo que empuja y daña alrededor.
+  - True Sight / Reveal      Ves el contorno de todos los enemigos a través de paredes.
+  - Terminator               Marca en rojo a todos los enemigos durante 15 s.
+
+Juggernaut (las da el modo de juego):
+  - Brutal Charge            Embestida imparable que daña a quien atropellas.
+  - Earthquake               Pisotón enorme con mucho empuje.
+
+Otros de la barra:
+  - Silbido [IconWhistle]    Botón de silbar (los supervivientes están obligados a silbar).
+
+Ya tienen icono (no hace falta, pero se pueden mejorar): Super Jump, Adrenaline,
+Shield, Self-Destruct, Roar y Dash.
+
+
+2. ICONOS DE ARMAS (ahora salen con un "?")
+-------------------------------------------
+Se ven en la armería, en la ranura de arma del HUD (tecla C) y en la tienda.
+Config: Settings > WeaponsConfig.
+  - Puño (Fists)       Pelea a puñetazos (arma de serie).
+  - Bastón (Staff)     Arma cuerpo a cuerpo de serie.
+  - Espada (Sword)     Arma cuerpo a cuerpo.
+  - Martillo (Hammer)  Arma cuerpo a cuerpo lenta y fuerte.
+  - Escopeta (Shotgun) Arma de fuego.
+  - RPG (Bazuca)       Lanzacohetes.
+
+
+3. ICONOS DE SKINS DE ARMA
+--------------------------
+Ahora no tienen icono propio: se ve el icono del arma teñido del color de la skin.
+Se ven en la armería y en la tienda (giro de skins y diaria). Config: Settings > SkinsConfig.
+  Default, Wood, Charcoal, Ice, Lava, Neon, Bubblegum, Gold, Diamond, Galaxy, Rainbow,
+  Sausage y VipGold (exclusiva del pase VIP).
+
+
+4. ICONOS DE MODOS DE JUEGO (ahora salen con un "?")
+----------------------------------------------------
+Se ven en la votación de modo y en la pantalla de carga de la partida.
+Config: Settings > ModesConfig.
+  - Classic           Un Ciego contra todos.
+  - Pure Blindness    Todos son ciegos.
+  - Team Blindness    Equipos de ciegos.
+  - Infection         Quien atrapa el Ciego se vuelve ciego también.
+  - Juggernaut        Un Ciego gigante y muy fuerte con habilidades propias.
+  - King              Quien tiene la corona gana puntos; hay que robarla.
+  - Tag               Pilla-pilla.
+
+
+5. IMÁGENES DE LA INTERFAZ QUE SON PROVISIONALES (placeholders)
+---------------------------------------------------------------
+Imágenes antiguas de un pack que se usan mientras tanto. Muchas ya no se ven porque la UI
+se rehízo con marcos y degradados, pero estas siguen en uso:
+  [CardSlate]          Fondo de las ranuras de la barra de habilidades y de la ranura de
+                       arma del HUD.
+  [StripSlate]         Fondo del aviso "WHISTLE IN Xs" (silbido obligatorio).
+  [HudHealthFrame] /
+  [HudHealthFill]      Marco y relleno de la barra de vida.
+  [BarTimeFrame] /
+  [BarTimeFill]        Barra del tiempo de la ronda.
+  [ClockFace] /
+  [ClockTicks]         Esfera y marcas del reloj de la ronda.
+  [GlyphBack]          Flecha del botón "Back" de todos los paneles.
+  [ButtonBack]         Flechas de anterior/siguiente al espectar.
+  [ButtonConfirm]      Botón "Continue" de la pantalla de resultados.
+  [PanelResults]       Fondo del resumen de resultados al acabar la ronda.
+  [CharacterBlind] /
+  [CharacterSurvivor]  Ilustraciones del Ciego y del Superviviente en el menú principal y
+                       en el anuncio de roles al empezar la ronda.
+  [IconBlindfold]      Logo de la transición de resultados, pestaña "Blind" del inventario
+                       y el icono de modo en la pantalla de carga.
+  [IconCamera]         Botón de espectar del menú.
+  [IconVision]         Icono de la pantalla de transición.
+  [IconArrow]          Flecha del indicador de sonidos (hacia dónde suena algo).
+  Otros iconos provisionales del pack: IconKatana, IconStaff, IconMace, IconPistol,
+  IconFists, IconBoombox, IconShadow, IconSonar, IconMountains.
+
+
+6. PASES Y PRODUCTOS (Creator Dashboard)
+----------------------------------------
+Cada pase y producto de desarrollador necesita su imagen al crearlo en el Creator
+Dashboard (y su ID en Settings > ShopConfig, ahora todos están a 0).
+  Pases: VIP, 3 Abilities, Double emote capacity, Party pack, Viral pack, Legend pack,
+         Coins x2.
+  Productos: paquetes de monedas (500, 1,500, 4,000, 10,000), multiplicadores de monedas
+         (x2 15 min, x2 1 h, x3 30 min), giros premium (habilidades de superviviente y de
+         ciego, skins, armas y emotes), precios de la tienda diaria (19 a 199 R$), salvar
+         la racha diaria, saltar al día siguiente y revivir.
+
+
+7. IMÁGENES DE LA EXPERIENCIA
+-----------------------------
+  - Icono del juego (512x512) y miniaturas/thumbnails (1920x1080) para la página de
+    Roblox. Recuerda cambiar el nombre de la experiencia de "Test" a "See or Die".
+  - Miniaturas de los 4 mapas para la votación de mapa: Desert, Floating Islands,
+    Ocean y Magic Forest.
+
+
+8. MODELOS 3D
+-------------
+  - Modelos de las armas (Espada, Bastón, Martillo, Escopeta): ahora son modelos
+    provisionales.
+  - Iconos de los emotes: no hace falta, se ve tu propio personaje bailando.
